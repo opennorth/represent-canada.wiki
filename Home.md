@@ -4,7 +4,7 @@
 
 ## Territory boundaries
 
-The territories either didn't respond or responded negatively to requests for shapefiles. [Google](http://support.google.com/fusiontables/bin/answer.py?hl=en&answer=1223347) has boundaries, uploaded by James Swansburg, CTO of Landmax Canada, a real estate brokerage.
+The territories either didn't respond or responded negatively to requests for shapefiles. [Google](http://support.google.com/fusiontables/bin/answer.py?hl=en&answer=1223347) has boundaries, uploaded by James Swansburg, CTO of Landmax Canada, a real estate brokerage. [CloudMade](http://downloads.cloudmade.com/americas/northern_america/canada) has OpenStreetMap-based boundaries. The `*.shapefiles.zip` files seem to be useless.
 
 ## Municipal boundaries
 
