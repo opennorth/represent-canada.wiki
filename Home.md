@@ -27,6 +27,7 @@ We currently use Census subdivisions. Alternatives include:
 
 There are listings of municipalities per province. Some listings provide a URL and phone number, others just a unique numeric ID.
 
+* [Federation of Canadian Municipalities](http://www.fcm.ca/home/about-us/membership/our-members.htm) URL
 * [Alberta](http://www.municipalaffairs.alberta.ca/am_municipal_codes.cfm) unique ID
 * [Ontario](http://www.mah.gov.on.ca/Page1591.aspx) URL, phone
 * [Quebec](http://www.toponymie.gouv.qc.ca/ct/toponymie-municipale/municipalites-arrondissements/toponymie_municipale.aspx)
