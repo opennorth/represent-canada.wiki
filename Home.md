@@ -17,6 +17,7 @@ We currently use Census subdivisions. Alternatives include:
 * [Manitoba Land Initiative](https://mli2.gov.mb.ca/) registration required
 * [AltaLIS Municipal Boundary file](http://www.altalis.com/prod_prop_mb.html) $625 and then $200/year
 * [Geomatics Yukon Municipal Boundaries](http://www.geomaticsyukon.ca/data/datasets)
+* [Elections PEI](http://www.electionspei.ca/municipalities) as KML or SHP
 
 ### Other boundaries
 
@@ -26,7 +27,9 @@ We currently use Census subdivisions. Alternatives include:
 
 There are listings of municipalities per province. Some listings provide a URL and phone number, others just a unique numeric ID.
 
-* [Alberta](http://www.municipalaffairs.alberta.ca/am_municipal_codes.cfm)
-* [Ontario](http://www.mah.gov.on.ca/Page1591.aspx)
+* [Alberta](http://www.municipalaffairs.alberta.ca/am_municipal_codes.cfm) unique ID
+* [Ontario](http://www.mah.gov.on.ca/Page1591.aspx) URL, phone
 * [Quebec](http://www.toponymie.gouv.qc.ca/ct/toponymie-municipale/municipalites-arrondissements/toponymie_municipale.aspx)
+* [Prince Edward Island](http://www.electionspei.ca/municipalities) address, phone, elections schedule
 
+Alberta offers [Excel files](http://municipalaffairs.alberta.ca/mc_municipal_profiles.cfm?fuseaction=Advanced) with the following information on municipalities: Finance & Debt Limit, Assessment, Grants, Property Tax Rates, Statistics.
