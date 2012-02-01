@@ -6,7 +6,7 @@
 
 ### Territory boundaries
 
-The territories either didn't respond or responded negatively to requests for shapefiles (elections.yukon@gov.yk.ca, electionsnwt@gov.nt.ca, info@elections.nu.ca). [Google](http://support.google.com/fusiontables/bin/answer.py?hl=en&answer=1223347) has boundaries, uploaded by James Swansburg, CTO of Landmax Canada, a real estate brokerage. [CloudMade](http://downloads.cloudmade.com/americas/northern_america/canada) has OpenStreetMap-based boundaries, but the `*.shapefiles.zip` files seem to be useless.
+The territories either didn't respond or responded negatively to requests for shapefiles (elections.yukon@gov.yk.ca, electionsnwt@gov.nt.ca, info@elections.nu.ca). [Google](http://support.google.com/fusiontables/bin/answer.py?hl=en&answer=1223347) has boundaries, uploaded by James Swansburg, CTO of Landmax Canada, a real estate brokerage, but these don't correspond to electoral boundaries. [CloudMade](http://downloads.cloudmade.com/americas/northern_america/canada) has OpenStreetMap-based boundaries, but the `*.shapefiles.zip` files seem to be useless.
 
 ### Municipal boundaries
 
