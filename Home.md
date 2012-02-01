@@ -2,11 +2,13 @@
 
 * [[Deployment]]
 
-## Territory boundaries
+## Boundaries
+
+### Territory boundaries
 
 The territories either didn't respond or responded negatively to requests for shapefiles (elections.yukon@gov.yk.ca, electionsnwt@gov.nt.ca, info@elections.nu.ca). [Google](http://support.google.com/fusiontables/bin/answer.py?hl=en&answer=1223347) has boundaries, uploaded by James Swansburg, CTO of Landmax Canada, a real estate brokerage. [CloudMade](http://downloads.cloudmade.com/americas/northern_america/canada) has OpenStreetMap-based boundaries, but the `*.shapefiles.zip` files seem to be useless.
 
-## Municipal boundaries
+### Municipal boundaries
 
 We currently use Census subdivisions. Alternatives include:
 
@@ -14,7 +16,17 @@ We currently use Census subdivisions. Alternatives include:
 * [StatCan Urban Area Boundary files](http://geodepot.statcan.gc.ca/2006/040120011618150421032019/02152114040118250609120519/021521140401182519011205_05-eng.jsp?catno=92-164-XWE2006001)
 * [Manitoba Land Initiative](https://mli2.gov.mb.ca/) registration required
 * [AltaLIS Municipal Boundary file](http://www.altalis.com/prod_prop_mb.html) $625 and then $200/year
+* [Geomatics Yukon Municipal Boundaries](http://www.geomaticsyukon.ca/data/datasets)
 
-## Other boundaries
+### Other boundaries
 
 [DataBC](http://www.data.gov.bc.ca/dbc/geo/wms/index.page) offers school, police and other district boundaries.
+
+## Miscellaneous
+
+There are listings of municipalities per province. Some listings provide a URL and phone number, others just a unique numeric ID.
+
+* [Alberta](http://www.municipalaffairs.alberta.ca/am_municipal_codes.cfm)
+* [Ontario](http://www.mah.gov.on.ca/Page1591.aspx)
+* [Quebec](http://www.toponymie.gouv.qc.ca/ct/toponymie-municipale/municipalites-arrondissements/toponymie_municipale.aspx)
+
