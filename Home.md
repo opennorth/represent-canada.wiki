@@ -32,6 +32,7 @@ There are listings of municipalities per province. Some listings provide a URL a
 * [Ontario](http://www.mah.gov.on.ca/Page1591.aspx) URL, phone
 * [Quebec](http://www.toponymie.gouv.qc.ca/ct/toponymie-municipale/municipalites-arrondissements/toponymie_municipale.aspx)
 * [Prince Edward Island](http://www.electionspei.ca/municipalities) address, phone
+* [Association francophone des municipalités du Nouveau-Brunswick](http://afmnb.org/municipalite_membre.cfm?id=12) URL, phone, email
 
 Alberta offers [Excel files](http://municipalaffairs.alberta.ca/mc_municipal_profiles.cfm?fuseaction=Advanced) with the following information on municipalities: Finance & Debt Limit, Assessment, Grants, Property Tax Rates, Statistics.
 
