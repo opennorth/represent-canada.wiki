@@ -16,7 +16,7 @@ We currently use Census subdivisions. Alternatives include:
 * [StatCan Urban Area Boundary files](http://geodepot.statcan.gc.ca/2006/040120011618150421032019/02152114040118250609120519/021521140401182519011205_05-eng.jsp?catno=92-164-XWE2006001)
 * [Manitoba Land Initiative](https://mli2.gov.mb.ca/) registration required
 * AltaLIS (AB) [Municipal Boundary file](http://www.altalis.com/prod_prop_mb.html) $625 and then $200/year
-* Information Services Corporation(SK) [Administrative Boundary Overlays](http://www.isc.ca/MapsandPhotos/GISData/Pages/AdministrativeBoundaryOverlays.aspx) $160/year
+* Information Services Corporation (SK) [Administrative Boundary Overlays](http://www.isc.ca/MapsandPhotos/GISData/Pages/AdministrativeBoundaryOverlays.aspx) $160/year
 * [Geomatics Yukon Municipal Boundaries](http://www.geomaticsyukon.ca/data/datasets)
 * [Elections PEI](http://www.electionspei.ca/municipalities) as KML or SHP
 
