@@ -1,6 +1,7 @@
 # Home
 
 * [[Deployment]]
+* [[Troubleshooting]]
 
 ## Boundaries
 
