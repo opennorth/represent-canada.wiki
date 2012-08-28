@@ -58,10 +58,11 @@ The `contains` query string parameter takes a latitude and a longitude (in that 
 
 ## Other Changes
 
-Unlike HowdTheyVote.ca, Represent does not require an API key. Data is mostly language-independent; if not, we try to provide the data in the official language of the jurisdiction. The data format is JSON. We do not currently provide XML, because there has been no demand for it. If you want or need XML, please [contact us](mailto:represent@opennorth.ca).
+Unlike HowdTheyVote.ca, Represent does not require an API key. Data is mostly language-independent; if not, we try to provide the data in the official language of the jurisdiction. The data format is JSON/JSONP. To turn on JSONP, just add a `callback` parameter to the query string. We do not currently provide XML, because there has been no demand for it. If you want or need XML, please [contact us](mailto:represent@opennorth.ca).
 
 ## Code Samples
 
 We are collecting code samples to help people use the API. So far we have:
 
 * [PHP](https://gist.github.com/3495005)
+* [Node.js](https://github.com/sprice/represent)
