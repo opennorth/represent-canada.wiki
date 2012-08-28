@@ -2,9 +2,9 @@
 
 You can use [Represent](http://represent.opennorth.ca/) to replace your `FindMember` and `FindRiding` HowdTheyVote.ca API calls. We encourage you to read the [API documentation](http://represent.opennorth.ca/api). We provide a quick transition guide below. If you have any questions or issues, we encourage you to contact us at [represent@opennorth.ca](mailto:represent@opennorth.ca).
 
-== FindMember
+## FindMember
 
-=== By postal code
+### By postal code
 
 A HowdTheyVote.ca postal code lookup looks like:
 
@@ -16,7 +16,7 @@ In Represent, it would be:
 
 The postal code must be uppercase without spaces. Have a look at a [sample JSON response](http://represent.opennorth.ca/postcodes/K1P5A5/?format=apibrowser) and read the [API documentation on postal code lookups](http://represent.opennorth.ca/api/#postcode) to interpret it. Note that you will get representatives for all levels of government for which we have data, not just the House of Commons. You can check which legislative body a representative belongs to by checking the value of `representative_set_name` for each representative.
 
-=== By latitude and longitude
+### By latitude and longitude
 
 A point lookup looks like:
 
@@ -28,9 +28,9 @@ In Represent, it would be:
 
 The `point` query string parameter takes a latitude and a longitude (in that order) separated by a comma. Please ensure that your coordinates use a period `.` as the decimal mark. Have a look at a [sample JSON response](http://represent.opennorth.ca/representatives/?point=49.2108,-123.0360&format=apibrowser). There's a lot more you can do with this API method. [Read the documentation](http://represent.opennorth.ca/api/#representative) to find out more.
 
-== FindRiding
+## FindRiding
 
-=== By postal code
+### By postal code
 
 A HowdTheyVote.ca postal code lookup looks like:
 
@@ -42,7 +42,7 @@ In Represent, it would be:
 
 The postal code must be uppercase without spaces. Have a look at a [sample JSON response](http://represent.opennorth.ca/postcodes/K1P5A5/?format=apibrowser) and read the [API documentation on postal code lookups](http://represent.opennorth.ca/api/#postcode) to interpret it. Note that you will get boundaries (ridings) from all levels of government for which we have data, not just the federal electoral districts. You can check which jurisdiction a boundary belongs to by checking the value of `boundary_set_name` for each boundary.
 
-=== By latitude and longitude
+### By latitude and longitude
 
 A point lookup looks like:
 
@@ -54,11 +54,11 @@ In Represent, it would be:
 
 The `contains` query string parameter takes a latitude and a longitude (in that order) separated by a comma. Please ensure that your coordinates use a period `.` as the decimal mark. Have a look at a [sample JSON response](http://represent.opennorth.ca/boundaries/federal-electoral-districts/?contains=49.2108,-123.0360&format=apibrowser). There's a lot more you can do with this API method. [Read the documentation](http://represent.opennorth.ca/api/#boundary) to find out more.
 
-== Other Changes
+## Other Changes
 
 Unlike HowdTheyVote.ca, Represent does not require an API key. Data is mostly language-independent; if not, we try to provide the data in the official language of the jurisdiction. The data format is JSON. We do not currently provide XML, because there has been no demand for it. If you want or need XML, please [contact us](mailto:represent@opennorth.ca).
 
-== Code Samples
+## Code Samples
 
 We are collecting code samples to help people use the API. So far we have:
 
