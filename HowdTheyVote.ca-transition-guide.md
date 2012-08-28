@@ -1,6 +1,6 @@
 *This is a draft transition guide for users of the [HowdTheyVote.ca API](http://howdtheyvote.ca/api-info.php), which is sadly shutting down on September 1, 2012.*
 
-You can use [Represent](http://represent.opennorth.ca/) to replace your `FindMember` and `FindRiding` HowdTheyVote.ca API calls. We encourage you to read the [API documentation](http://represent.opennorth.ca/api). We provide a quick transition guide below. If you have any questions or issues, we encourage you to contact us at [represent@opennorth.ca](mailto:represent@opennorth.ca).
+You can use [Represent](http://represent.opennorth.ca/) to replace your `FindMember` and `FindRiding` HowdTheyVote.ca API calls. We encourage you to read the [Represent API documentation](http://represent.opennorth.ca/api). We provide a quick transition guide below. If you have any questions or issues, we encourage you to contact us at [represent@opennorth.ca](mailto:represent@opennorth.ca).
 
 ## FindMember
 
