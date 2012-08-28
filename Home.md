@@ -2,6 +2,7 @@
 
 * [[Deployment]]
 * [[Troubleshooting]]
+* [[HowdTheyVote.ca Transition Guide]]
 
 ## Boundaries
 
