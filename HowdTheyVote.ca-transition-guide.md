@@ -2,7 +2,7 @@
 
 You can use [Represent](http://represent.opennorth.ca/) to replace your `FindMember` and `FindRiding` HowdTheyVote.ca API calls. We encourage you to read the [Represent API documentation](http://represent.opennorth.ca/api). We provide a quick transition guide below.
 
-If you have any questions or issues, please contact us at [represent@opennorth.ca](mailto:represent@opennorth.ca).
+If you have any questions or issues, please contact us at [represent@opennorth.ca](mailto:represent@opennorth.ca) or send a message to our [Google group](https://groups.google.com/forum/?fromgroups#!forum/represent-canada).
 
 ## FindMember
 
