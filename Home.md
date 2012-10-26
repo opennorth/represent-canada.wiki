@@ -1,6 +1,5 @@
 # Home
 
-* [[Deployment]]
 * [[Troubleshooting]]
 * [[HowdTheyVote.ca Transition Guide]]
 
