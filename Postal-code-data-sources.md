@@ -4,7 +4,8 @@
 
 ## Postal code centroids
 
-* [Geocoder.ca free downloads](http://geocoder.ca/?freedata=1)
+* [Geocoder.ca](http://geocoder.ca/?freedata=1)
+* [GeoNames.org](http://download.geonames.org/export/zip/) (may be a subset of [these larger files](http://download.geonames.org/export/dump/))
 * DMTI Spatial CanMap Postal CodeOM Suite
 
 ## Postal code to electoral district
