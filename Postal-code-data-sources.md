@@ -6,6 +6,8 @@ There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/
 
 ## Postal code centroids
 
+Many of the following databases are reported to have duplicate entries.
+
 * [Geocoder.ca](http://geocoder.ca/?freedata=1) (free)
 * [GeoNames.org postal code files](http://download.geonames.org/export/zip/) (free)
 * [GeoNames.org data dumps](http://download.geonames.org/export/dump/) may be a superset of the postal code files (free)
