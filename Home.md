@@ -2,6 +2,7 @@
 
 * [[Troubleshooting]]
 * [[HowdTheyVote.ca Transition Guide]]
+* [[Postal code data sources]]
 
 ## Boundaries
 
