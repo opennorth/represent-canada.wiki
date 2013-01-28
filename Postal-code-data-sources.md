@@ -1,4 +1,4 @@
-There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/where-can-i-find-canadian-postal-code-geometries) with more information.
+There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/where-can-i-find-canadian-postal-code-geometries) with more information. Canada Post's [data products](http://www.canadapost.ca/cpo/mc/business/productsservices/mailing/pcdp.jsf) don't seem to include boundaries or centroids.
 
 ## Postal code boundaries
 
