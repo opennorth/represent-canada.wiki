@@ -1,13 +1,13 @@
 ## Postal code boundaries
 
-* DMTI Spatial CanMap Postal CodeOM Suite
+* DMTI Spatial CanMap Postal Code OM Suite
 
 ## Postal code centroids
 
 * [Geocoder.ca](http://geocoder.ca/?freedata=1)
 * [GeoNames.org postal code files](http://download.geonames.org/export/zip/)
 * [GeoNames.org data dumps](http://download.geonames.org/export/dump/) may be a superset of the postal code files
-* DMTI Spatial CanMap Postal CodeOM Suite
+* DMTI Spatial CanMap Postal Code OM Suite
 
 ## Postal code to electoral district
 
