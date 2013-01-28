@@ -1,17 +1,23 @@
+There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/where-can-i-find-canadian-postal-code-geometries) with more information.
+
 ## Postal code boundaries
 
-* DMTI Spatial CanMap Postal Code OM Suite
+* DMTI Spatial CanMap Postal Code Suite (~$10,000)
 
 ## Postal code centroids
 
-* [Geocoder.ca](http://geocoder.ca/?freedata=1)
-* [GeoNames.org postal code files](http://download.geonames.org/export/zip/)
-* [GeoNames.org data dumps](http://download.geonames.org/export/dump/) may be a superset of the postal code files
-* DMTI Spatial CanMap Postal Code OM Suite
+* [Geocoder.ca](http://geocoder.ca/?freedata=1) (free)
+* [GeoNames.org postal code files](http://download.geonames.org/export/zip/) (free)
+* [GeoNames.org data dumps](http://download.geonames.org/export/dump/) may be a superset of the postal code files (free)
+* [ZipCodeDownload.com Canada 6-digit Postal Code Data Premium Edition](http://zipcodedownload.com/Products/Compare/CAN6) ($99.95)
+* [IGEOCODE Canada Postal Codes Premium Edition](http://www.igeocode.com/products/capostalcodes/demo) ($125.95)
+* [Zip-Codes.com Canadian Postal Code Database Standard Version](http://www.zip-codes.com/canadian-postal-code-database.asp) ($149.95)
+* [Geografx Canadian 6-Digit Postal Codes](http://www.geografx.com/postal-codes-fsaldu-fsa-post-zip-code-point-data.html#fsaldu_postal_codes_canada) (?)
+* DMTI Spatial CanMap Postal Code Suite (~$10,000)
 
 ## Postal code to electoral district
 
-* Statistics Canada [Postal Codes by Federal Ridings File (PCFRF)](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92F0193X)
+* Statistics Canada [Postal Codes by Federal Ridings File (PCFRF)](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92F0193X) ($2,500)
 
 ## Past sources
 
