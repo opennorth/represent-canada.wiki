@@ -23,6 +23,8 @@ We currently use Census subdivisions. Alternatives include:
 * [Geomatics Yukon Municipal Boundaries](http://www.geomaticsyukon.ca/data/datasets)
 * [Elections PEI](http://www.electionspei.ca/municipalities) as KML or SHP
 
+### Ward boundaries
+
 The following municipalities on Montreal Island have no subdivisions:
 
 * Baie-d'Urfé
