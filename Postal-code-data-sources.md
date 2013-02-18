@@ -13,6 +13,7 @@ Many of the following databases are reported to have duplicate entries.
 * [GeoNames.org data dumps](http://download.geonames.org/export/dump/) may be a superset of the postal code files (free)
 * [ZipCodeDownload.com Canada 6-digit Postal Code Data Premium Edition](http://zipcodedownload.com/Products/Compare/CAN6) ($99.95)
 * [IGEOCODE Canada Postal Codes Premium Edition](http://www.igeocode.com/products/capostalcodes/demo) ($125.95)
+* [GeoData Ltd](http://www.geopostcodes.com/canada_zip_codes) (€99.95)
 * [Zip-Codes.com Canadian Postal Code Database Standard Version](http://www.zip-codes.com/canadian-postal-code-database.asp) ($149.95)
 * [Geografx Canadian 6-Digit Postal Codes](http://www.geografx.com/postal-codes-fsaldu-fsa-post-zip-code-point-data.html#fsaldu_postal_codes_canada) (?)
 * DMTI Spatial CanMap Postal Code Suite (~$10,000)
