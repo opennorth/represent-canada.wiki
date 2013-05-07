@@ -1,10 +1,5 @@
 There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/where-can-i-find-canadian-postal-code-geometries) with more information. Canada Post's [data products](http://www.canadapost.ca/cpo/mc/business/productsservices/mailing/pcdp.jsf) don't seem to include boundaries or centroids.
 
-* FSA boundaries: [Statistics Canada Forward Sortation Area Boundary File](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92-179-X&lang=eng)
-* FSA centroids: [GeoNames.org postal code files](http://download.geonames.org/export/zip/) (free)
-* LDU boundaries: DMTI Spatial CanMap Postal Code Suite (~$10,000)
-* Canada Post Postal Code Address Data (up to ~$50,000)
-
 ## LDU centroids
 
 Many of the following databases are reported to have duplicate entries.
@@ -17,9 +12,13 @@ Many of the following databases are reported to have duplicate entries.
 * [Geografx Canadian 6-Digit Postal Codes](http://www.geografx.com/postal-codes-fsaldu-fsa-post-zip-code-point-data.html#fsaldu_postal_codes_canada) (?)
 * DMTI Spatial CanMap Postal Code Suite (~$10,000)
 
-## Postal code to electoral district
+## Miscellaneous
 
+* FSA boundaries: [Statistics Canada Forward Sortation Area Boundary File](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92-179-X&lang=eng)
+* FSA centroids: [GeoNames.org postal code files](http://download.geonames.org/export/zip/) (free)
 * Statistics Canada [Postal Codes by Federal Ridings File (PCFRF)](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92F0193X) ($2,500)
+* LDU boundaries: DMTI Spatial CanMap Postal Code Suite (~$10,000)
+* Canada Post Postal Code Address Data (up to ~$50,000)
 
 ## Past sources
 
