@@ -1,16 +1,9 @@
 There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/where-can-i-find-canadian-postal-code-geometries) with more information. Canada Post's [data products](http://www.canadapost.ca/cpo/mc/business/productsservices/mailing/pcdp.jsf) don't seem to include boundaries or centroids.
 
-## FSA boundaries
-
-* [Statistics Canada Forward Sortation Area Boundary File](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92-179-X&lang=eng)
-
-## LDU boundaries
-
-* DMTI Spatial CanMap Postal Code Suite (~$10,000)
-
-## FSA centroids
-
-* [GeoNames.org postal code files](http://download.geonames.org/export/zip/) (free)
+* FSA boundaries: [Statistics Canada Forward Sortation Area Boundary File](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92-179-X&lang=eng)
+* FSA centroids: [GeoNames.org postal code files](http://download.geonames.org/export/zip/) (free)
+* LDU boundaries: DMTI Spatial CanMap Postal Code Suite (~$10,000)
+* Canada Post Postal Code Address Data (up to ~$50,000)
 
 ## LDU centroids
 
