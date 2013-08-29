@@ -16,6 +16,7 @@ Many of the following databases are reported to have duplicate entries.
 
 * FSA boundaries: [Statistics Canada Forward Sortation Area Boundary File](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92-179-X&lang=eng)
 * FSA centroids: [GeoNames.org postal code files](http://download.geonames.org/export/zip/) (free)
+* Canadian Postal Code Directory, a large book of postal codes and address ranges updated once a year (last update February 28, 2013), no digital version is available, 1-800-565-4362 for information ($199.95)
 * Statistics Canada [Postal Codes by Federal Ridings File (PCFRF)](http://www5.statcan.gc.ca/bsolc/olc-cel/olc-cel?catno=92F0193X) ($2,500)
 * LDU boundaries: DMTI Spatial CanMap Postal Code Suite (~$10,000)
 * Canada Post Postal Code Address Data (up to ~$50,000)
