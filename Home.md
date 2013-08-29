@@ -23,16 +23,6 @@ We currently use Census subdivisions. Alternatives include:
 * [Geomatics Yukon Municipal Boundaries](http://www.geomaticsyukon.ca/data/datasets)
 * [Elections PEI](http://www.electionspei.ca/municipalities) as KML or SHP
 
-### Ward boundaries
-
-The following municipalities on Montreal Island have no subdivisions:
-
-* Baie-d'Urfé
-* Hampstead
-* L'Île-Dorval
-* Mont-Royal
-* Montréal-Ouest
-
 ### Other boundaries
 
 [DataBC](http://www.data.gov.bc.ca/dbc/geo/wms/index.page) offers school, police and other district boundaries.
