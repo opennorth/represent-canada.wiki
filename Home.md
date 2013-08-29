@@ -39,5 +39,3 @@ There are listings of municipalities per province. Some listings provide a URL a
 * [Association francophone des municipalités du Nouveau-Brunswick](http://afmnb.org/municipalite_membre.cfm?id=12) URL, phone, email
 
 Alberta offers [Excel files](http://municipalaffairs.alberta.ca/mc_municipal_profiles.cfm?fuseaction=Advanced) with the following information on municipalities: Finance & Debt Limit, Assessment, Grants, Property Tax Rates, Statistics.
-
-If desperate, we may look into using LinkedIn, Twitter, or Yellow Pages for local representative data.
