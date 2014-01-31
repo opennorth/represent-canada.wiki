@@ -26,7 +26,3 @@ We currently use Census subdivisions. Alternatives include:
 ### Other boundaries
 
 [DataBC](http://www.data.gov.bc.ca/dbc/geo/wms/index.page) offers school, police and other district boundaries.
-
-## Miscellaneous
-
-Alberta offers [Excel files](http://municipalaffairs.alberta.ca/mc_municipal_profiles.cfm?fuseaction=Advanced) with the following information on municipalities: Finance & Debt Limit, Assessment, Grants, Property Tax Rates, Statistics.
