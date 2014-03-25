@@ -49,5 +49,6 @@ ogr2ogr -f "ESRI Shapefile" qc/wip/Sept-Iles-2497007.shp qc/wip/Uashat-2497802.s
 1. Open a municipal districts boundary file in QGIS
 1. Vector > Geoprocessing Tools > Dissolve
 1. Dissolve field: ID_ARON
+1. Output shapefile: same name in qc/boroughs
 
 *Lévis and Québec error on dissolve.*
