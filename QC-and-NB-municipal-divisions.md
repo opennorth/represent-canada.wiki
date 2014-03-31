@@ -18,7 +18,7 @@ ruby qc/districts/sets.rb
 ```
 
 * Copy the output into `qc/districts/definition.py`
-* Comment out jurisdictions whose catalogs have more complete data (Dorval, Kirkland, Lévis).
+* Comment out jurisdictions whose catalogs have more complete data (Dorval, Kirkland).
 
 ```
 invoke ogr2ogr --base=qc/districts
