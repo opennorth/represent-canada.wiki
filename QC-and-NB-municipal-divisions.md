@@ -19,6 +19,7 @@ ruby qc/districts/sets.rb
 
 * Copy the output into `qc/districts/definition.py`
 * Comment out jurisdictions whose catalogs have more complete data (Dorval, Kirkland).
+* Remove jurisdictions whose name duplicates anothers: Plessisville (32045).
 
 ```
 invoke ogr2ogr --base=qc/districts
