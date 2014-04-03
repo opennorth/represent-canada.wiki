@@ -48,6 +48,9 @@ ogr2ogr -f "ESRI Shapefile" qc/wip/Sept-Iles-2497007.shp qc/wip/Uashat-2497802.s
 ### Boroughs
 
 1. Open a municipal districts boundary file in QGIS
+1. Right-click on the layer
+1. Select "Properties"
+1. General > Data source encoding > latin1
 1. Vector > Geoprocessing Tools > Dissolve
 1. Dissolve field: ID_ARON
 1. Output shapefile: same name in qc/boroughs
