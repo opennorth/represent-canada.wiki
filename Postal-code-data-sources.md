@@ -1,5 +1,10 @@
 There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/where-can-i-find-canadian-postal-code-geometries) with more information. Canada Post's [data products](http://www.canadapost.ca/cpo/mc/business/productsservices/mailing/pcdp.jsf) don't seem to include boundaries or centroids.
 
+## Addresses by ward
+
+* Toronto: [Address Points](https://www1.toronto.ca/wps/portal/contentonly?vgnextoid=91415f9cd70bb210VgnVCM1000003dd60f89RCRD) includes a column for ward
+* Montreal: [Sections de vote par adresse civique](http://donnees.ville.montreal.qc.ca/dataset/elections-2013-section-vote-par-adresse)
+
 ## LDU centroids
 
 Many of the following databases are reported to have duplicate entries.
