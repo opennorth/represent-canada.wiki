@@ -1,9 +1,3 @@
-* [[QC and NB municipal divisions]]
-* [[Operating the throttle]]
-* [[Troubleshooting]]
-* [[Postal code data sources]]
-* [[Boundaries]]
-
 ## Maintenance
 
 * [Check the status and warnings for scrapers](http://scrapers.herokuapp.com/)
