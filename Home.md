@@ -7,13 +7,6 @@ Quarterly
 
 ## Maintenance
 
-### Manual
-
-Yearly
-
-* Purchase postal code centroids and run `loadpostcodes`
-* Check for updates to postal code concordances and run `loadpostcodeconcordance`
-
 ### Automatic
 
 Quarterly
@@ -22,3 +15,10 @@ Quarterly
 * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca#maintenance)
 * [represent-canada-quality](https://github.com/opennorth/represent-canada-quality/blob/master/README.md#maintenance)
 * [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/blob/master/scripts/country-ca/README.md#maintenance)
+
+### Manual
+
+Yearly
+
+* Purchase postal code centroids and run `loadpostcodes`
+* Check for updates to postal code concordances and run `loadpostcodeconcordance`
