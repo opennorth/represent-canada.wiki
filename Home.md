@@ -1,7 +1,5 @@
 ## Monitoring
 
-Quarterly
-
 * [Check the status and warnings for scrapers](http://scrapers.herokuapp.com/)
 * [Run data quality specs](https://github.com/opennorth/represent-canada-quality#readme): [Travis log](https://travis-ci.org/opennorth/represent-canada-quality/)
 
