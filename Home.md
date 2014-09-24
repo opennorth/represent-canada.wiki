@@ -6,3 +6,4 @@
 * Update postal code centroids and postal code concordances
 * [Update OCDIDs](https://github.com/opencivicdata/ocd-division-ids/tree/master/scripts/country-ca#usage)
 * [Tidy scraper code and update `constants.py`](https://github.com/opencivicdata/scrapers-ca#maintenance)
+* [Update `automatic.rb`](https://github.com/opennorth/represent-canada-quality#running-tests)
