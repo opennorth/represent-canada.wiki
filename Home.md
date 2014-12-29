@@ -7,8 +7,8 @@
 
 Quarterly
 
-* [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks): [Troubleshooting](https://github.com/opennorth/represent-canada/wiki/Troubleshooting)
 * Check the Represent data request progress spreadsheet for manual requests
+* [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks): [Troubleshooting](https://github.com/opennorth/represent-canada/wiki/Troubleshooting)
 * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca#maintenance)
 * [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/blob/master/scripts/country-ca/README.md#maintenance)
 
