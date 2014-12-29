@@ -5,17 +5,14 @@
 
 ## Maintenance
 
-### Automatic
-
 Quarterly
 
 * [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks): [Troubleshooting](https://github.com/opennorth/represent-canada/wiki/Troubleshooting)
+* Check the Represent data request progress spreadsheet for manual requests
 * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca#maintenance)
 * [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/blob/master/scripts/country-ca/README.md#maintenance)
 
-### Manual
-
-Yearly
+Annually
 
 * Purchase postal code centroids and run `loadpostcodes`
 * Check for updates to postal code concordances and run `loadpostcodeconcordance`
