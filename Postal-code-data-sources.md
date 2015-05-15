@@ -8,7 +8,7 @@ There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/
 ## LDU centroids
 
 Many of the following databases are reported to have duplicate entries.
-
+* [GreatData.com Canada Latitude and Longitude Database] (http://greatdata.com/canada-postalcodes-lat-long) ($599) 
 * [Geocoder.ca](http://geocoder.ca/?freedata=1) (free)
 * [ZipCodeDownload.com Canada 6-digit Postal Code Data Premium Edition](http://zipcodedownload.com/Products/Compare/CAN6) ($99.95)
 * [IGEOCODE Canada Postal Codes Premium Edition](http://www.igeocode.com/products/capostalcodes/demo) ($125.95)
