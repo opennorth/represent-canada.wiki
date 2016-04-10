@@ -1,6 +1,6 @@
 ## Monitoring
 
-* [Check the status and warnings for scrapers](http://scrapers.herokuapp.com/)
+* [Check the status and warnings for scrapers](https://scrapers.herokuapp.com/)
 * [Check the consistency of the database](https://github.com/opennorth/scrapers_ca_app#checking-consistency)
 
 ## Maintenance
