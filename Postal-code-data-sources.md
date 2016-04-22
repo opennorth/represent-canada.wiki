@@ -15,7 +15,7 @@ Many of the following databases are reported to have duplicate entries.
 * [GeoData Ltd](http://www.geopostcodes.com/canada_zip_codes) ($149.95)
 * [Zip-Codes.com Canadian Postal Code Database Standard Version](http://www.zip-codes.com/canadian-postal-code-database.asp) ($149.95)
 * [Maponics Canadian Postal Codes Database](http://www.maponics.com/products/gis-map-data/canadian-postal-codes-database/overview) (?)
-* [Geografx Canadian 6-Digit Postal Codes](http://www.geografx.com/postal-codes-fsaldu-fsa-post-zip-code-point-data.html#fsaldu_postal_codes_canada) (?)
+* [Geografx Canadian 6-Digit Postal Codes](http://www.geografx.com/postal-codes-fsaldu-fsa-post-zip-code-point-data.html#fsaldu_postal_codes_canada) (~$11,275 per user)
 * DMTI Spatial CanMap Postal Code Suite (~$10,000)
 
 ## Miscellaneous
