@@ -7,7 +7,7 @@
 
 Quarterly
 
-* Check the Represent data request progress spreadsheet for manual requests
+* Check the [Represent data request progress spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests
 * [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/tree/master/scripts/country-ca#maintenance)
 * [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks) ([Troubleshooting](https://github.com/opennorth/represent-canada/wiki/Troubleshooting))
 * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca#maintenance)
