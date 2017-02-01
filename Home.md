@@ -32,7 +32,7 @@ We track adoption in the `CSV Schema` sheet of a [private spreadsheet](https://d
 
 The `Name` and `Code` columns should have the same values in the same order as `Sheet1`. `Actions this year` tracks any request activity in this year, and `Actions prior years` stores any from prior years.
 
-At the start of each year, we move the values from `Actions this year` to `Actions prior years`, unless the status is `Done`. *Note: Cut-and-paste removes conditional formatting. Instead, copy-and-paste, and then delete the origin's cell contents.*
+At the start of each year, we move the values from `Actions this year` to `Actions prior years`, unless the status is `Done`. *Note: Cut-and-paste removes conditional formatting. Instead, copy-and-paste and then delete the origin cell's contents.*
 
 ### 1. Sending a request to a government
 
