@@ -1,4 +1,36 @@
-## 3D features
+## Django app
+
+### Load time dependencies
+
+When running a management command, you get this error:
+
+    OSError: dlopen(/usr/local/lib/libgdal.dylib, 6): Symbol not found: _GEOSArea
+
+Add these lines to the top of `represent/settings.py` (but don't commit this change!):
+
+```python
+GDAL_LIBRARY_PATH = '/usr/local/lib/libgdal.dylib'
+import ctypes
+ctypes.CDLL(GDAL_LIBRARY_PATH)
+```
+
+[Source](https://gist.github.com/acdha/ee4e4efee0f47e6953c05b2f060eb4ad#gistcomment-1889163)
+
+### Missing gettext binaries
+
+When running the `makemessages` or `compilemessages` management commands, you get an error like:
+
+    CommandError: Can't find msguniq. Make sure you have GNU gettext tools 0.15 or newer installed.
+
+Link some binaries:
+
+    brew info gettext
+    cd /usr/local/Cellar/gettext/VERSION/bin
+    ln -ns msgattrib msgfmt msgmerge msguniq xgettext /usr/local/bin
+
+## Boundaries
+
+### 3D features
 
 When running `python manage.py loadshapefiles`, you get this error:
 
@@ -10,7 +42,7 @@ Shapefiles with 3D features cause this error. To correct it, run:
 
 replacing `SHAPEFILE` with the name of your shapefile.
 
-## Missing projection file
+### Missing projection file
 
 If you get this error:
 
