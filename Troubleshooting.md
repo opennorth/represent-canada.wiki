@@ -1,4 +1,4 @@
-## Django app
+## Django
 
 ### Load time dependencies
 
