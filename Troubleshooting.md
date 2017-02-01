@@ -28,8 +28,6 @@ Link some binaries:
     cd /usr/local/Cellar/gettext/VERSION/bin
     ln -ns msgattrib msgfmt msgmerge msguniq xgettext /usr/local/bin
 
-## Boundaries
-
 ### 3D features
 
 When running `python manage.py loadshapefiles`, you get this error:
@@ -44,7 +42,7 @@ replacing `SHAPEFILE` with the name of your shapefile.
 
 ### Missing projection file
 
-If you get this error:
+When running `python manage.py loadshapefiles`, you get this error:
 
     TypeError: source and target must be of type SpatialReference
 
