@@ -89,17 +89,17 @@ After successfully importing the data into Represent, recognize the government f
 
 In your browser:
 
-* Search `<municipality> logo` on [Google Images](https://images.google.com/). If different municipalities have the same name, add the province. If the results are irrelevant, add a descriptor like `city` or `town` as appropriate.
-* Click `Tools`, `Color`, `Black and white` to check if there are any official black-and-white logo. If not, set it back to `Any color`.
-* Download a high resolution version of the logo, preferably in PNG format.
+* [Search](https://images.google.com/) `<municipality> logo`. If different municipalities have the same name, add the province. If the results are irrelevant, add a descriptor like `city` or `town` as appropriate.
+* Click `Tools`, `Color`, `Black and white` to check if there are any black-and-white logos. If not, reset `Color` to `Any color`.
+* Download a high-resolution logo, preferably in PNG format.
 
 In an image editor:
 
 * Change the image to grayscale if it is not black-and-white.
-* Trim the borders. The image height should be 100 pixels or greater. If not, find another image.
-* Resize the image height to 100 pixels.
-* If the width is an odd number, increase the canvas width by 1 pixel.
-* Save the image as PNG-24 with a filename like `<municipality>.png` to `finder/static/img/logos/`
+* Trim the borders. The height should be 100 pixels or more. If not, find another image.
+* Resize the height to 100 pixels.
+* If the width is an odd number, widen the canvas by 1 pixel.
+* Save the image as PNG-24 to `finder/static/img/logos/<municipality>.png`
 
 In a text editor:
 
