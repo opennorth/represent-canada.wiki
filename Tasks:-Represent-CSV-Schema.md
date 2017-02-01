@@ -14,7 +14,7 @@ At the start of each year, we move the values from `Actions this year` to `Actio
 
 ### 1. Sending a request to a government
 
-If a government has an open data catalog according to `Sheet1`, we can send a request to the contact email in `Sheet1`.
+If a government has an open data catalog according to `Sheet1`, we can send a request to the contact email in `Sheet1`. Note that, if it is a federal, provincial or territorial government, the request must go to the legislature, not the government. No legislature in Canada has open data yet.
 
 If `Actions prior years` is empty, send this template email with an info sheet ([English](https://drive.google.com/open?id=0B9zgYYy0ZABtNFJCVjFqNkp4bVk), [French](https://drive.google.com/open?id=0B9zgYYy0ZABtaHA1bDJVbWpXOEU)) in attachment:
 
