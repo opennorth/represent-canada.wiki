@@ -30,7 +30,7 @@ By publishing this information in a standardized format at a stable URL, governm
 
 We track adoption in the `CSV Schema` sheet of a [private spreadsheet](https://docs.google.com/spreadsheets/d/1AmLQD2KwSpz3B4eStLUPmUQJmOOjRLI3ZUZSD5xUTWM/edit#gid=743638453). *Note: The `Sheet1` sheet is used to generate [open_data_canada](https://github.com/jpmckinney/open_data_canada), so don't change its columns.*
 
-The `Name` and `Code` columns should have the same values in the same order as `Sheet1`. `Actions this year` tracks any request activity in this year. `Actions prior years` stores the activity from prior years.
+The `Name` and `Code` columns should have the same values in the same order as `Sheet1`. `Actions this year` tracks any request activity in this year, and `Actions prior years` stores any from prior years.
 
 If a government has an open data catalog according to `Sheet1`, we can send a request to the contact email in `Sheet1`.
 
