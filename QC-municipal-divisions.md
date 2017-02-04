@@ -16,6 +16,8 @@ invoke ogr2ogr --base=qc/districts
 
 Four municipalities contain 7 Indian reserves and Indian settlements, which must be merged.
 
+**TODO** Update instructions to change the main data file containing all boundaries.
+
 ```
 python qc/wip/run.py
 ogr2ogr -f "ESRI Shapefile" qc/wip/Oka-2472032.shp qc/wip/Kanesatake-2472802.shp -update -append
