@@ -1,14 +1,3 @@
-## NB
-
-See [esri-dump](https://github.com/openaddresses/esri-dump/).
-
-```
-npm install -g esri-dump
-esri-dump http://geonb.snb.ca/ArcGIS/rest/services/GeoNB_ENB_MunicipalWards/MapServer/0 > nb/wards/wards.geojson
-ogr2ogr -f "ESRI Shapefile" nb/wards nb/wards/wards.geojson
-invoke ogr2ogr --base=nb/wards
-```
-
 ## QC
 
 ### Districts
