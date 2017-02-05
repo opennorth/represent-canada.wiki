@@ -23,7 +23,7 @@ In [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app):
 
 * Run `./manage.py mappings` and `./manage.py checkmappings`
 
-Check [this master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests. If a cell in the `Next boundary` column is highlighted in yellow, then its shapefile is out-of-date and must be requested.
+Check [this master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests. If a cell in the `Next boundary` column is highlighted in yellow, then its shapefile is out-of-date and must be requested. If the cell is highlighted in beige, then it's unknown whether its shapefile is out-of-date (and its shapefile is not online).
 
 ### Annually
 
