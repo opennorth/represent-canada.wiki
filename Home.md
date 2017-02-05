@@ -26,7 +26,7 @@ Read the documentation of:
 Read the deployment instructions of:
 
 * [represent-canada](https://github.com/opennorth/represent-canada/tree/master/deployment#readme) on dedicated servers
-* [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app/#development) on Heroku (`scrapers`)
+* [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app/#deployment) on Heroku (`scrapers`)
 
 Other deployments are:
 
