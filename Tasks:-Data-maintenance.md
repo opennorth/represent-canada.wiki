@@ -53,6 +53,12 @@ Quebec electoral districts                                   Expected authority 
 
 Newfoundland and Labrador and Quebec have non-standard licensing arrangements.
 
+```
+Bonnyville No. 87 wards                                      Expected slug to be Bonnyville No. 87 divisions not Bonnyville No. 87 wards
+```
+
+Bonnyville No. 87 has non-standard boundary names.
+
 ### `invoke urls`
 
 ```
