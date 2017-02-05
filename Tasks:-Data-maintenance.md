@@ -22,24 +22,43 @@ Annually
 
 Some of the maintenance tasks return output that is expected and requires no action.
 
-### invoke definitions
+### `invoke definitions`
 
 ```
 Richmond, NS districts                                       Expected slug to be Richmond districts not Richmond, NS districts
 Paroisse de Plessisville districts                           Expected slug to be Plessisville districts not Paroisse de Plessisville districts
+```
+
+We need to disambiguate Richmond, NS from Richmond, QC and Paroisse de Plessisville from Ville de Plessisville.
+
+```
 ocd-division/country:ca/csd:2425213/borough:1                unknown name: check slug and domain manually
 ocd-division/country:ca/csd:2425213/borough:2                unknown name: check slug and domain manually
 ocd-division/country:ca/csd:2425213/borough:3                unknown name: check slug and domain manually
+```
+
+The identifiers don't yet exist in [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/).
+
+```
 Hamilton wards                                               Non-unique values
+```
+
+Hamilton's `licence_url` is the same as its `source_url`.
+
+```
 Newfoundland and Labrador electoral districts (2006)         Expected LICENSE.txt to match "all rights reserved" template
 Newfoundland and Labrador electoral districts                Expected LICENSE.txt to match "all rights reserved" template
 Quebec electoral districts                                   Expected authority to be Her Majesty the Queen in Right of Quebec not Directeur général des élections du Québec
 ```
 
-### invoke urls
+Newfoundland and Labrador and Quebec have non-standard licensing arrangements.
+
+### `invoke urls`
 
 ```
 302 http://chathamkentopendata.chatham-kent.opendata.arcgis.com/datasets/1f4428dd5d764320b4246d190cfb70cb_0
 404 https://www.geosask.ca/
 404 https://www.geosask.ca/Portal/jsp/terms_popup.jsp
 ```
+
+GeoSask and Chatham Kent's open data catalog no longer exist. GeoSask's data files are now available from Elections Saskatchewan but without a license, so we continue to attribute GeoSask.
