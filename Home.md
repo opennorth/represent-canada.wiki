@@ -2,7 +2,7 @@
 
 Read the READMEs of:
 
-* [represent-canada](https://github.com/opennorth/represent-canada): the [represent.opennorth.ca](https://represent.opennorth.ca/) Django project, which depends on three Django apps:
+* [represent-canada](https://github.com/opennorth/represent-canada): the [represent.opennorth.ca](https://represent.opennorth.ca/) Django project, which depends on:
   * [represent-boundaries](https://github.com/opennorth/represent-boundaries)
   * [represent-postcodes](https://github.com/opennorth/represent-postcodes)
   * [represent-reps](https://github.com/opennorth/represent-reps)
