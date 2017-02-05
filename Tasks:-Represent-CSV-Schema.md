@@ -60,6 +60,7 @@ If a government responds with a link to a CSV in a data catalog, log the activit
 
 * Describe how to author and configure a `CSVScraper`
 * If the scraper errors, describe how to report errors to governments
+* Create a representative set in the [Django admin](http://represent.opennorth.ca/admin/representatives/representativeset/) if it doesn't already exist
 
 ### 4. Recognizing the government
 
