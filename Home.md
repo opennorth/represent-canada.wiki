@@ -8,7 +8,7 @@ Read the READMEs of:
   * [represent-reps](https://github.com/opennorth/represent-reps)
 * [represent-canada-data](https://github.com/opennorth/represent-canada-data): public boundary data
 * [represent-canada-private-data](https://github.com/opennorth/represent-canada-private-data): private boundary data
-* [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app): the [scrapers.herokuapp.com](https://scrapers.herokuapp.com/) Django project, which has a submodule for:
+* [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app): the [scrapers.herokuapp.com](https://scrapers.herokuapp.com/) Django project, which uses:
   * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/)
 * [represent-canada-csv-proxy](https://github.com/opennorth/represent-canada-csv-proxy): the [represent-csv-proxy.herokuapp.com](https://represent-csv-proxy.herokuapp.com/) Sinatra app
 
