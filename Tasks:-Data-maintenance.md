@@ -61,4 +61,4 @@ Newfoundland and Labrador and Quebec have non-standard licensing arrangements.
 404 https://www.geosask.ca/Portal/jsp/terms_popup.jsp
 ```
 
-GeoSask and Chatham Kent's open data catalog no longer exist. GeoSask's data files are now available from Elections Saskatchewan but without a license, so we continue to attribute GeoSask.
+GeoSask and Chatham Kent's open data catalog no longer exist. Saskatchewan electoral districts are now available from Elections Saskatchewan but without a license, so we continue to attribute GeoSask.
