@@ -1,3 +1,11 @@
+## Tasks
+
+* [[Tasks: Data maintenance]]
+* [[Tasks: Represent CSV Schema]]
+* [[Tasks: Request boundaries]]
+* [[Tasks: Miscellaneous]]
+* [[Troubleshooting]]
+
 ## Documentation
 
 Read the documentation of:
@@ -28,11 +36,3 @@ Other deployments are:
   * Publishes MP's Twitter accounts, used by the `scrapers-ca` `ca` scraper
 * [represent-canada-csv-proxy](https://github.com/opennorth/represent-canada-csv-proxy) on Heroku (`represent-csv-proxy`)
   * Issue: [Roll into `scrapers-ca`](https://github.com/opennorth/represent-canada/issues/98)
-
-## Tasks
-
-* [[Tasks: Data maintenance]]
-* [[Tasks: Represent CSV Schema]]
-* [[Tasks: Request boundaries]]
-* [[Tasks: Miscellaneous]]
-* [[Troubleshooting]]
