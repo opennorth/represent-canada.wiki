@@ -1,19 +1,31 @@
-**TO DO:** Add more detail.
+## Tasks
 
-Regularly
+Refer to the [[Troubleshooting]] page if you encounter errors.
+
+### Regularly
 
 * [Check the status and warnings for scrapers](https://scrapers.herokuapp.com/)
+  * Click once on "Last success" to sort broken scrapers to the top
+  * Click on a row's "Exception" to see a backtrace to assess the complexity of the error
+  * If a scraper has a warning symbol, you can click it to read the warnings
+  * If a scraper has a green plus symbol, then you should add it to Represent via the [Django admin](https://represent.opennorth.ca/admin/representatives/representativeset/)
 * [Check the consistency of the database](https://github.com/opennorth/scrapers_ca_app#checking-consistency)
 
-Quarterly
+### Quarterly
 
-* Check the [Represent data request progress spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests
+Run the maintenance tasks of:
+
 * [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/tree/master/scripts/country-ca#maintenance)
-* [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks) ([Troubleshooting](https://github.com/opennorth/represent-canada/wiki/Troubleshooting))
 * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca#maintenance)
-* Run `./manage.py mappings` and `./manage.py checkmappings` from [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app)
+* [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks)
 
-Annually
+In [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app):
+
+* Run `./manage.py mappings` and `./manage.py checkmappings`
+
+Check [this master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests. If a cell in the `Next boundary` column is highlighted in yellow, then its shapefile is out-of-date and must be requested.
+
+### Annually
 
 * Purchase postal code centroids and run `loadpostcodes`
 * Check for updates to postal code concordances and run `loadpostcodeconcordance`
