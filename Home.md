@@ -36,3 +36,5 @@ Other deployments are:
   * Publishes MP's Twitter accounts, used by the `scrapers-ca` `ca` scraper
 * [represent-canada-csv-proxy](https://github.com/opennorth/represent-canada-csv-proxy) on Heroku (`represent-csv-proxy`)
   * Issue: [Roll into `scrapers-ca`](https://github.com/opennorth/represent-canada/issues/98)
+
+Add a maintainer as a collaborator on Heroku.
