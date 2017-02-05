@@ -29,7 +29,7 @@ Richmond, NS districts                                       Expected slug to be
 Paroisse de Plessisville districts                           Expected slug to be Plessisville districts not Paroisse de Plessisville districts
 ```
 
-We need to disambiguate Richmond, NS from Richmond, QC and Paroisse de Plessisville from Ville de Plessisville.
+We need to disambiguate Richmond, NS from Richmond, QC and Paroisse de Plessisville, QC from Ville de Plessisville, QC.
 
 ```
 ocd-division/country:ca/csd:2425213/borough:1                unknown name: check slug and domain manually
