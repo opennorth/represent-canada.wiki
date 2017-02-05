@@ -1,6 +1,6 @@
 ## Documentation
 
-Read the READMEs of:
+Read the documentation of:
 
 * [represent-canada](https://github.com/opennorth/represent-canada): the [represent.opennorth.ca](https://represent.opennorth.ca/) Django project, which depends on:
   * [represent-boundaries](https://github.com/opennorth/represent-boundaries)
