@@ -62,6 +62,10 @@ If a government responds with a link to a CSV in a data catalog, log the activit
 * If the scraper errors, describe how to report errors to governments
 * Create a representative set in the [Django admin](http://represent.opennorth.ca/admin/representatives/representativeset/) if it doesn't already exist
 
+If the representative set lacks its own unique boundary set because its jurisdiction has no subdivisions, then the [CSV Downloads](http://represent.opennorth.ca/data/) page will not be able to determine which province it belongs to, and will list it under "Uncategorized". To correct this, assign a province to the representative set in `uncategorized_map` in [data.js](https://github.com/opennorth/represent-canada/blob/master/finder/static/js/data.js).
+
+If a representative set introduces a new `elected_office`, it will have to be added to `order` in [demo.js](https://github.com/opennorth/represent-canada/blob/master/finder/static/js/demo.js).
+
 ### 4. Recognizing the government
 
 After successfully importing the data into Represent, recognize the government for adopting the standard. You can celebrate the adoption with a [tweet](https://twitter.com/opennorth/status/578960200620765184). Most importantly, add the adopter's logo to page for the [Represent CSV Schema](http://represent.opennorth.ca/government/).
