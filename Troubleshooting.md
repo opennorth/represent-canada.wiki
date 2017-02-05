@@ -6,11 +6,12 @@ When running a management command, you get this error:
 
     OSError: dlopen(/usr/local/lib/libgdal.dylib, 6): Symbol not found: _GEOSArea
 
-Add these lines to the top of `represent/settings.py` (but don't commit this change!):
+Add these lines to `represent/settings.py`:
 
 ```python
-GDAL_LIBRARY_PATH = '/usr/local/lib/libgdal.dylib'
 import ctypes
+
+GDAL_LIBRARY_PATH = '/usr/local/lib/libgdal.dylib'
 ctypes.CDLL(GDAL_LIBRARY_PATH)
 ```
 
