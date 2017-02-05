@@ -15,8 +15,13 @@ Read the documentation of:
 
 ## Deployment
 
+Read the deployment instructions of:
+
 * [represent-canada](https://github.com/opennorth/represent-canada/tree/master/deployment#readme) on dedicated servers
 * [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app/#development) on Heroku (`scrapers`)
+
+Other deployments are:
+
 * [represent-canada-csv-proxy](https://github.com/opennorth/represent-canada-csv-proxy) on Heroku (`represent-csv-proxy`)
   * Issue: [This should be rolled into `scrapers-ca`](https://github.com/opennorth/represent-canada/issues/98)
 * [image-proxy](https://github.com/jpmckinney/image-proxy) on Heroku (`represent-image-proxy`)
