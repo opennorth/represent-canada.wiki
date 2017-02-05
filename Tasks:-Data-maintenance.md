@@ -1,3 +1,5 @@
+**TO DO:** Add more detail.
+
 Regularly
 
 * [Check the status and warnings for scrapers](https://scrapers.herokuapp.com/)
