@@ -1,4 +1,4 @@
-**TO DO**
+**TO DO**: Add all steps.
 
 If a federal, provincial or territorial election uses new boundaries, remember to update the representative set's boundary set in the [Django admin](http://represent.opennorth.ca/admin/representatives/representativeset/).
 
