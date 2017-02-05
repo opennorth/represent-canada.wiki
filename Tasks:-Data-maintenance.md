@@ -6,9 +6,9 @@ Refer to the [[Troubleshooting]] page if you encounter errors.
 
 * [Check the status and warnings for scrapers](https://scrapers.herokuapp.com/)
   * Click once on "Last success" to sort broken scrapers to the top
-  * Click on a row's "Exception" to see a backtrace to assess the complexity of the error
+  * Click on a row's "Exception" to see a backtrace to assess the error
   * If a scraper has a warning symbol, you can click it to read the warnings
-  * If a scraper has a green plus symbol, then you should add it to Represent via the [Django admin](https://represent.opennorth.ca/admin/representatives/representativeset/)
+  * If a scraper has a green plus symbol, add it to Represent via the [Django admin](https://represent.opennorth.ca/admin/representatives/representativeset/)
 * [Check the consistency of the database](https://github.com/opennorth/scrapers_ca_app#checking-consistency)
 
 ### Quarterly
