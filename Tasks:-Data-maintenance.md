@@ -34,7 +34,9 @@ Check [this master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9E
 
 Some of the maintenance tasks return output that is expected and requires no action.
 
-### `invoke definitions`
+### represent-canada-data
+
+#### `invoke definitions`
 
 ```
 Richmond, NS districts                                       Expected slug to be Richmond districts not Richmond, NS districts
@@ -71,7 +73,7 @@ Bonnyville No. 87 wards                                      Expected slug to be
 
 Bonnyville No. 87 has non-standard boundary names.
 
-### `invoke urls`
+#### `invoke urls`
 
 ```
 302 http://chathamkentopendata.chatham-kent.opendata.arcgis.com/datasets/1f4428dd5d764320b4246d190cfb70cb_0
@@ -80,3 +82,17 @@ Bonnyville No. 87 has non-standard boundary names.
 ```
 
 GeoSask and Chatham Kent's open data catalog no longer exist. Saskatchewan electoral districts are now available from Elections Saskatchewan but without a license, so we continue to attribute GeoSask.
+
+### scrapers-ca
+
+#### `invoke sources_and_assertions`
+
+```
+Expected 2 sources after 4 requests ca/people.py
+Expected 2 sources after 3 requests ca_ab/people.py
+Expected 2 sources after 3 requests ca_sk/people.py
+```
+
+* `ca`: We don't add a source URL for the Twitter usernames. A request validates the photo.
+* `ca_ab`: A request retrieves the temporary CSV file.
+* `ca_sk`: A request caches the photo.
