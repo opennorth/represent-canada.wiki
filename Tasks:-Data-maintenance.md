@@ -85,6 +85,37 @@ GeoSask and Chatham Kent's open data catalog no longer exist. Saskatchewan elect
 
 ### scrapers-ca
 
+#### `invoke tidy`
+
+```
+County of Grande Prairie No. 1 Council                       Expected Grande Prairie County No. 1 Municipal district Council
+Strathcona County Council                                    Expected Strathcona County Municipal Council
+Langley Township Council                                     Expected Langley District Council
+Haldimand County Council                                     Expected Haldimand County City Council
+Markham City Council                                         Expected Markham Town Council
+```
+
+The task uses a jurisdiction's Census data to guess its legislature's proper name. However, Census data may not correspond with how the jurisdiction refers to its legislature.
+
+```
+Conseil municipal de Dollard-Des-Ormeaux                     Expected Conseil municipal de Dollard-Des Ormeaux
+```
+
+The task uses the English name of a jurisdiction. For Quebec jurisdictions, we use the French name.
+
+```
+ca_on_waterloo_region                                        Expected ca_on_waterloo
+```
+
+We use a different module name for the Region of Waterloo to avoid a collision with the City of Waterloo.
+
+```
+ca_mb                                                        Check: http://www.gov.mb.ca/legislature/
+ca_nb                                                        Check: http://www.gnb.ca/legis/index.asp
+```
+
+If the jurisdiction's `url` contains a path, the task reminds you to double-check that the path is correct.
+
 #### `invoke sources_and_assertions`
 
 ```
