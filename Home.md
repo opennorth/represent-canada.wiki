@@ -18,13 +18,11 @@ The service is heavily automated and can be maintained by a single highly traine
 
 The project imports boundary data by cloning two repositories: one [public](https://github.com/opennorth/represent-canada-data) and one [private](https://github.com/opennorth/represent-canada-private-data). Read [[Tasks: Request boundaries]] for more.
 
-The project imports representative data by requesting a `data_url` for each [representative set](https://represent.opennorth.ca/representative-sets/?limit=0). The requests are either to [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app) or [represent-canada-csv-proxy](https://github.com/opennorth/represent-canada-csv-proxy), both of which runn on Heroku.
+The project imports representative data by requesting a `data_url` for each [representative set](https://represent.opennorth.ca/representative-sets/?limit=0). The `data_url` points to [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app), which runs on Heroku.
 
 `scrapers_ca_app` wraps [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/), which contains HTML and CSV scrapers. HTML scrapers are more expensive to maintain, so we regularly [[request municipalities with open data catalogs to publish CSV data|Tasks: Represent CSV Schema]].
 
-In rare cases, we work with external partners to manually fill a Google Sheet whose headers match our [CSV Schema](http://represent.opennorth.ca/government/). We do this rarely, because our automated systems can't determine when that manual data goes stale. We have done this for provincial elections and for major users who want to run a large campaign against multiple municipalities; in the latter case, we create a representative set with a slug like `campaign-set-#` to indicate to other users that it is an irregular representative set. We track the [contact information of the maintainers of these Google Sheets](https://docs.google.com/spreadsheets/d/1FGOwCh7zVDeB68JzNdGn5NdRw_r75BYTTh-9lqXLUZ0/edit#gid=0), and collect the Google Sheets into a [folder](https://drive.google.com/drive/u/0/folders/0B7gRCWnI02hoazF4cWY3dVRTN28).
-
-A [representative set](http://represent.opennorth.ca/representative-sets/?limit=0) whose source is a Google Sheet has a `data_url` containing `represent-csv-proxy.herokuapp.com`. A representative set whose source is an HTML or CSV scraper has a `data_url` containing `"scrapers.herokuapp.com`.
+In rare cases, we work with external partners to manually fill a Google Sheet whose headers match our [CSV Schema](http://represent.opennorth.ca/government/). We do this rarely, because our automated systems can't determine when that manual data goes stale. We have done this for provincial elections and for major users who want to run a large campaign against multiple municipalities; in the latter case, we create a representative set with a slug like `campaign-set-#` to indicate to other users that it is an irregular representative set. We collect the Google Sheets into a [folder](https://drive.google.com/drive/u/0/folders/0B7gRCWnI02hoazF4cWY3dVRTN28) and track the creation date and contact information of the maintainers of the Google Sheets in the CSV scrapers.
 
 ### Other pieces
 
@@ -45,8 +43,6 @@ Read the documentation of:
   * [represent-canada-private-data](https://github.com/opennorth/represent-canada-private-data): private boundary data
 * [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app): the [scrapers.herokuapp.com](https://scrapers.herokuapp.com/) Django project, which uses:
   * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/)
-* [represent-canada-csv-proxy](https://github.com/opennorth/represent-canada-csv-proxy): the [represent-csv-proxy.herokuapp.com](https://represent-csv-proxy.herokuapp.com/) Sinatra app
-  * Issue: [Roll into `scrapers-ca`](https://github.com/opennorth/represent-canada/issues/98)
 
 ### Deployment
 
@@ -63,5 +59,3 @@ Other deployments are:
   * Caches photos, used by the `scrapers-ca` `ca_sk` scraper via AWS Cloudfront
 * [scrapers-ca-ruby](https://github.com/opennorth/scrapers-ca-ruby#deployment) on Heroku (`scrapers-ruby`)
   * Publishes MP's Twitter accounts, used by the `scrapers-ca` `ca` scraper
-* [represent-canada-csv-proxy](https://github.com/opennorth/represent-canada-csv-proxy) on Heroku (`represent-csv-proxy`)
-  * Issue: [Roll into `scrapers-ca`](https://github.com/opennorth/represent-canada/issues/98)
