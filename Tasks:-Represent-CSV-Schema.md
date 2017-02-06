@@ -56,11 +56,14 @@ If a government responds with a link to a CSV in a data catalog, log the activit
 
 ### 3. Importing the data into Represent
 
-**TO DO:**
-
-* Describe how to author and configure a `CSVScraper`
-* If the scraper errors, describe how to report errors to governments
-* Create a representative set in the [Django admin](http://represent.opennorth.ca/admin/representatives/representativeset/) if it doesn't already exist
+1. Create a directory in [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/) like `ca_on_toronto` (lowercase and underscored [ISO 3166-2:CA code](https://en.wikipedia.org/wiki/ISO_3166-2:CA) and Census geographic name). If a directory already exists, overwrite its contents.
+1. Copy the `__init__.py` and `people.py` files from any module whose `people.py` file subclasses `CSVScraper`.
+1. In `__init__.py`, update the class name, the `division_id`, `division_name`, `name`, and `url` properties, and the `get_organizations` method. Look up the Census geographic name in `country-ca.csv` to find the `division_id` and `url`. If the name matches multiple rows, determine which is the correct one. Open the `url` in a browser to check it's correct. Navigate to the council page to inform the `get_organizations` method.
+1. In `people.py`, update the class name and `csv_url`. For the rest, read the documentation of `CSVScraper` in `utils.py`, and read other `people.py` files that subclass `CSVScraper`.
+1. Run `pupa update ca_xx_xxxxxxxx`. Modify the module until `pupa` runs without error; however, some CSV errors can't be recovered from. Report any CSV errors to the government publisher.
+1. Push your changes, then update the `scrapers` submodule in [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app/) and deploy to Heroku: `git commit scrapers -m 'update scrapers' && git push && git push heroku`
+1. Run the scraper on Heroku: `heroku run ./manage.py update ca_xx_xxxxxxxx`
+1. Create a representative set in the [Django admin](http://represent.opennorth.ca/admin/representatives/representativeset/) if it doesn't already exist and run the "Update from data source" action on the representative set.
 
 If the representative set lacks its own unique boundary set because its jurisdiction has no subdivisions, then the [CSV Downloads](http://represent.opennorth.ca/data/) page will not be able to determine which province it belongs to, and will list it under "Uncategorized". To correct this, assign a province to the representative set in `uncategorized_map` in [data.js](https://github.com/opennorth/represent-canada/blob/master/finder/static/js/data.js).
 
