@@ -58,7 +58,7 @@ If a government responds with a link to a CSV in a data catalog, log the activit
 
 #### `scrapers-ca` and `scrapers_ca_app`
 
-1. Create a directory in [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/) like `ca_on_toronto` (lowercase and underscored [ISO 3166-2:CA code](https://en.wikipedia.org/wiki/ISO_3166-2:CA) and Census geographic name). If it exists, overwrite its contents.
+1. Create a directory in [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/) like `ca_on_toronto` (lowercase and underscored [ISO 3166-2:CA code](https://en.wikipedia.org/wiki/ISO_3166-2:CA) and Census geographic name). Add a `_candidates` suffix if it scrapes candidates. If the directory already exists, overwrite its contents.
 1. Copy the `__init__.py` and `people.py` files from any module whose `people.py` file subclasses `CSVScraper`.
 1. In `__init__.py`, update the class name, the `division_id`, `division_name`, `name`, and `url` properties, and the `get_organizations` method. Look up the Census geographic name in `country-ca.csv` to find the `division_id` and `url`. If the name matches multiple rows, determine which is the correct one. Open the `url` in a browser to check it's correct. Navigate to the council page to inform the `get_organizations` method.
 1. In `people.py`, update the class name and `csv_url`. For the rest, read the documentation of `CSVScraper` in `utils.py`, and read other `people.py` files that subclass `CSVScraper`.
