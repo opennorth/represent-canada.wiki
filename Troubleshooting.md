@@ -57,4 +57,4 @@ When running `pupa update MODULE_NAME`, you get this an error like:
 
     pupa.exceptions.UnresolvedIdError: multiple objects returned for Organization pseudo id ~{"classification": "legislature"}: {'ocd-organization/e2e60bfc-d58a-4fcb-829f-f33c1855a29f', 'ocd-organization/976d17d7-4866-4c58-9c70-643564459c74'}
 
-Changing the `name` of a jurisdiction in `__init__.py` will cause this error. From `scrapers_ca_app`, run `./manage.py flush MODULE_NAME` to clear that jurisdiction from the database.
+Changing the `name` property in `__init__.py` will cause this error. From `scrapers_ca_app`, run `./manage.py flush MODULE_NAME` to clear that jurisdiction from the database.
