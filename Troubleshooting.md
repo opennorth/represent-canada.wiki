@@ -1,4 +1,4 @@
-## Django
+## `represent-canada`
 
 ### Load time dependencies
 
@@ -29,6 +29,8 @@ Link some binaries:
     cd /usr/local/Cellar/gettext/VERSION/bin
     ln -ns msgattrib msgfmt msgmerge msguniq xgettext /usr/local/bin
 
+## `represent-canada-data`
+
 ### 3D features
 
 When running `python manage.py loadshapefiles`, you get this error:
@@ -48,3 +50,11 @@ When running `python manage.py loadshapefiles`, you get this error:
     TypeError: source and target must be of type SpatialReference
 
 It's because you are missing a `.prj` file.
+
+## `scrapers-ca` and `scrapers_ca_app`
+
+When running `pupa update MODULE_NAME`, you get this an error like:
+
+    pupa.exceptions.UnresolvedIdError: multiple objects returned for Organization pseudo id ~{"classification": "legislature"}: {'ocd-organization/e2e60bfc-d58a-4fcb-829f-f33c1855a29f', 'ocd-organization/976d17d7-4866-4c58-9c70-643564459c74'}
+
+Changing the `name` of a jurisdiction in `__init__.py` will cause this error. From `scrapers_ca_app`, run `./manage.py flush MODULE_NAME` to clear that jurisdiction from the database.
