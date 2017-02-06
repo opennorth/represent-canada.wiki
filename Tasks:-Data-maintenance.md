@@ -83,6 +83,24 @@ Bonnyville No. 87 has non-standard boundary names.
 
 GeoSask and Chatham Kent's open data catalog no longer exist. Saskatchewan electoral districts are now available from Elections Saskatchewan but without a license, so we continue to attribute GeoSask.
 
+#### `invoke spreadsheet`
+
+```
+Census divisions          no extra
+Census subdivisions       no extra
+ocd-division/country:ca/cd:1205 no record
+ocd-division/country:ca/cd:1207 no record
+ocd-division/country:ca/cd:1210 no record
+ocd-division/country:ca/cd:1211 no record
+ocd-division/country:ca/cd:1212 no record
+ocd-division/country:ca/cd:1214 no record
+ocd-division/country:ca/cd:1215 no record
+ocd-division/country:ca/cd:1216 no record
+ocd-division/country:ca/cd:1218 no record
+```
+
+The spreadsheet only tracks federal, provincial, territorial and Census subdivision boundaries.
+
 ### scrapers-ca
 
 #### `invoke tidy`
