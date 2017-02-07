@@ -25,11 +25,6 @@ In [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app):
 
 Check [this master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests. If a cell in the `Next boundary` column is highlighted in yellow, then its shapefile is out-of-date and must be requested. If the cell is highlighted in beige, then it's unknown whether its shapefile is out-of-date (and its shapefile is not online).
 
-### Annually
-
-* Purchase postal code centroids and run `loadpostcodes`
-* Check for updates to postal code concordances and run `loadpostcodeconcordance`
-
 ## Expected output
 
 Some of the maintenance tasks return output that is expected and requires no action.
