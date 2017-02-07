@@ -145,3 +145,34 @@ Expected 2 sources after 3 requests ca_sk/people.py
 * `ca`: We don't add a source URL for the Twitter usernames. A request validates the photo.
 * `ca_ab`: A request retrieves the temporary CSV file.
 * `ca_sk`: A request caches the photo.
+
+### `scrapers_ca_app`
+
+#### `manage.py mappings`
+
+```
+>1 subtypes for ocd-division/country:ca/csd:2466023: ['borough', 'district']
+```
+
+We haven't yet written code to handle these cases. The corresponding boundary sets will be excluding from the mappings.
+
+```
+No division ocd-division/country:ca/csd:2425213/borough:1 for https://represent.opennorth.ca/boundary-sets/desjardins-districts/
+No division ocd-division/country:ca/csd:2425213/borough:2 for https://represent.opennorth.ca/boundary-sets/les-chutes-de-la-chaudiere-est-districts/
+No division ocd-division/country:ca/csd:2425213/borough:3 for https://represent.opennorth.ca/boundary-sets/les-chutes-de-la-chaudiere-ouest-districts/
+No subtypes for ocd-division/country:ca/cd:1212
+No subtypes for ocd-division/country:ca/cd:1214
+No subtypes for ocd-division/country:ca/csd:2432045
+No subtypes for ocd-division/country:ca/csd:2470035
+```
+
+The identifiers don't yet exist in [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/).
+
+#### `manage.py checkmappings`
+
+```
+No match for ... from https://represent.opennorth.ca/boundaries/new-brunswick-electoral-districts-2006/?limit=0
+No match for ... from https://represent.opennorth.ca/boundaries/newfoundland-and-labrador-electoral-districts-2006/?limit=0
+```
+
+You can ignore errors for historical boundaries.
