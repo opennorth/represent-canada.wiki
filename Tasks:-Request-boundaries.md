@@ -6,4 +6,6 @@ Update the conditional formatting of the `Next boundary` column in [this master 
 
 Determine whether municipalities without a value in the 'Shapefile' column and with a population greater than 10,000 have subdivisions, by finding the page for municipal council on each website. If the municipality has no subdivisions, put 'N/A' in columns G to N.
 
+https://github.com/opennorth/represent-canada/issues/102
+
 If you need to know the EPSG code for a PRJ file, use the [Prj2EPSG](http://prj2epsg.org/search) service.
