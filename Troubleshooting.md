@@ -67,4 +67,4 @@ When running `pupa update MODULE_NAME`, you get this an error like:
 
     DETAIL:  Key (division_id)=(ocd-division/country:ca/csd:3519049/ward:1) is not present in table "opencivicdata_division".
 
-Run `pupa dbinit ca` to load the missing divisions.
+Run `heroku run "OCD_DIVISION_CSV='scrapers/country-ca.csv' pupa dbinit ca"` to load the missing divisions.
