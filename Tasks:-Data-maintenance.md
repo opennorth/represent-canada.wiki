@@ -49,6 +49,13 @@ ocd-division/country:ca/csd:2425213/borough:3                unknown name: check
 The identifiers don't yet exist in [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/).
 
 ```
+Montréal boroughs and districts                              Expected slug to match \AMontréal (boroughs|districts)\Z not Montréal boroughs and districts
+Montréal boroughs and districts                              Expected authority to be Ville de Montréal not Directeur général des élections du Québec
+```
+
+The boundary set is exceptional, since the Conseil municipal has representatives of the borough and district levels.
+
+```
 Hamilton wards                                               Non-unique values
 ```
 
