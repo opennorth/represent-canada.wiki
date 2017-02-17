@@ -4,6 +4,8 @@
 
 This is the most frequent email, but there is no resolution for the error. You can write longer or shorter messages using the following information:
 
+> The page http://represent.opennorth.ca/demo/ doesn't use the Represent API's postcodes endpoint. It instead submits any user-provided text to Google, which transforms it to a latitude and longitude. Note that Google has postcode errors.
+
 > As written in the documentation at http://represent.opennorth.ca/api/#postcode:
 
 >> Using postal codes is error prone, because a postal code can match multiple boundaries and because postal codes change constantly. For 100% accuracy, geocode addresses using the Bing, Google, MapQuest or Yahoo geocoding APIs, and then submit a latitude and longitude to the boundaries or representatives endpoints. Latitudes and longitudes never change and always match a single boundary.
