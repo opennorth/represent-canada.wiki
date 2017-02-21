@@ -32,7 +32,7 @@ If they are concerned than an online campaign will exceed the rate limit, explai
 
 FYI, the server has served over a million requests in a day without a service disrupt, so a user would need to send millions of requests per day over a long period to disrupt service.
 
-If there is reason to believe a user will disrupt the service, either the user or we may set up a dedicated server for their exclusive use. This has yet to occur.
+If there is reason to believe a user will disrupt the service, either the user or we may set up a dedicated server for their exclusive use. This has yet to occur. If it does, consider using this draft [Service Level Agreement](https://docs.google.com/document/d/1w9yl-EWpKn5JpTy9fNWqGhyxFGHeL7G5PusOMg52lxk/edit).
 
 ## A user requests or offers representatives data for a new jurisdiction
 
@@ -47,3 +47,7 @@ The first option provides good quality data at no cost. The second option provid
 ## A user reports incorrect data
 
 If the scraper is broken according to the [dashboard](https://scrapers.herokuapp.com/), fix it. Otherwise, review the data in Represent, and correct any errors in the scraper.
+
+## A user requests custom development
+
+In general, we do not work with clients to build new services using the API or to integrate the API into existing systems. Instead, we refer users to consultancies in our [referral program](https://docs.google.com/spreadsheets/d/10yP8aESPdXYV47Ot2JqQzTryT5vfPYaxtKEFtketpmU/edit#gid=0).
