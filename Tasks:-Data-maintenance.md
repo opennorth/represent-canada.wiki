@@ -19,10 +19,6 @@ Run the maintenance tasks of:
 * [scrapers-ca](https://github.com/opencivicdata/scrapers-ca#maintenance)
 * [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks)
 
-In [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app):
-
-* Run `./manage.py mappings` and `./manage.py checkmappings`
-
 Check [this master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests. If a cell in the `Next boundary` column is highlighted in yellow, then its shapefile is out-of-date and must be requested. If the cell is highlighted in beige, then it's unknown whether its shapefile is out-of-date (and its shapefile is not online).
 
 ## Expected output
@@ -171,6 +167,8 @@ No subtypes for ocd-division/country:ca/csd:2470035
 The identifiers don't yet exist in [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/).
 
 #### `manage.py checkmappings`
+
+*This command no longer exists, but we retain this documentation in case we restore it.*
 
 ```
 No match for ... from https://represent.opennorth.ca/boundaries/new-brunswick-electoral-districts-2006/?limit=0
