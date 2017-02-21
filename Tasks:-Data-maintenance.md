@@ -15,9 +15,9 @@ Refer to the [[Troubleshooting]] page if you encounter errors, and the [expected
 
 Run the maintenance tasks of:
 
-* [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/tree/master/scripts/country-ca#maintenance)
-* [scrapers-ca](https://github.com/opencivicdata/scrapers-ca#maintenance)
-* [represent-canada-data](https://github.com/opennorth/represent-canada-data#regular-tasks)
+* [ocd-division-ids](https://github.com/opencivicdata/ocd-division-ids/blob/master/scripts/country-ca/README.md#maintenance)
+* [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/blob/master/README.md#maintenance)
+* [represent-canada-data](https://github.com/opennorth/represent-canada-data/blob/master/README.md#regular-tasks)
 
 Check [this master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) for manual requests. If a cell in the `Next boundary` column is highlighted in yellow, then its shapefile is out-of-date and must be requested. If the cell is highlighted in beige, then it's unknown whether its shapefile is out-of-date (and its shapefile is not online).
 
