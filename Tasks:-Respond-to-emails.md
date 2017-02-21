@@ -24,6 +24,16 @@ This is the most frequent email, but there is no resolution for the error. You c
 
 > Since Open North (and our users) cannot afford that data, we instead rely on latitude-longitude data for postal codes. Relying on lat-long will be inaccurate for the postal codes that cross electoral boundaries - and we can’t be sure that the lat-long itself is accurate. At the provincial level, only Quebec offers concordances.
 
+## A user will exceed the rate limit
+
+If they are doing a one-time batch job, ask them to simply submit one request per second. If this would take too long to complete (weeks), inform them that they will be permitted to exceed the rate limit for a period.
+
+If they are concerned than an online campaign will exceed the rate limit, explain that we only block IPs that cause a heavy load over an extended and uninterrupted period.
+
+FYI, the server has served over a million requests in a day without a service disrupt, so a user would need to send millions of requests per day over a long period to disrupt service.
+
+If there is reason to believe a user will disrupt the service, either the user or we may set up a dedicated server for their exclusive use. This has yet to occur.
+
 ## A user requests or offers representatives data for a new jurisdiction
 
 The options in order of preference are to:
