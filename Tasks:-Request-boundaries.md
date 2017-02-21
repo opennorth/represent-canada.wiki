@@ -10,7 +10,7 @@ At the start of each year, update the conditional formatting of the `Next bounda
 
 A low priority task is determining whether municipalities without a value in the `Shapefile?` column and with a value greater than 10,000 in the `Population` column have subdivisions, by finding the page for the municipal council on each website and evaluating whether members are elected per division or at-large. If it has no subdivisions, put `N/A` in columns G to N.
 
-In the past, we have trained non-experts to perform the tasks below using [similar instructions](https://docs.google.com/document/d/1I4xdWK14CrjSdyb0KVRILzhTEaHQHqdXlpXX_SxVp80/edit).
+In the past, we trained non-experts to perform the tasks below using [these instructions](https://docs.google.com/document/d/1I4xdWK14CrjSdyb0KVRILzhTEaHQHqdXlpXX_SxVp80/edit).
 
 ## 1. Sending a request to a government
 
