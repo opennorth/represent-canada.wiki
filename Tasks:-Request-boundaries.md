@@ -26,7 +26,7 @@ If you'll be sending dozens of emails, it will be easier to [perform a mail merg
 
 ## 3. Importing the data into Represent
 
-See [these instructions](https://docs.google.com/document/d/1I4xdWK14CrjSdyb0KVRILzhTEaHQHqdXlpXX_SxVp80/edit) and the [represent-canada-data instructions](https://github.com/opennorth/represent-canada-data/#process-shapefiles). You should then re-run the [represent-canada-data maintenance tasks](https://github.com/opennorth/represent-canada-data/#regular-tasks), setting the `--base` option to the new directory you created, except for the `spreadsheet` task which you should run as documented.
+See [these instructions](https://docs.google.com/document/d/1I4xdWK14CrjSdyb0KVRILzhTEaHQHqdXlpXX_SxVp80/edit) and the [represent-canada-data instructions](https://github.com/opennorth/represent-canada-data/#process-shapefiles). After creating the definition file and adding the data files, re-run the [represent-canada-data maintenance tasks](https://github.com/opennorth/represent-canada-data/#regular-tasks), setting the `--base` option to the new directory you created, except for the `spreadsheet` task which you should run as documented.
 
 In rare cases, two boundary sets will have the same slug. To resolve the collision, change the slug of the least populated place by adding a province suffix (e.g. to disambiguate Richmond, QC from Richmond, NS) or by adding a type prefix (e.g. to disambiguate Ville de Plessisville from Paroisse de Plessisville). After changing the slug, you may need to delete the boundary set via the [Django admin](https://represent.opennorth.ca/admin/boundaries/boundaryset/).
 
