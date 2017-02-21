@@ -8,7 +8,7 @@ Read the [README sheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzP
 
 At the start of each year, update the conditional formatting of the `Next boundary` column in [the master spreadsheet](https://docs.google.com/spreadsheets/d/1ihCIDc9EtvxF7kzPg3Yk6e928DN7JzaycH92IBYr0QU/edit#gid=25) to highlight a cell if its text contains the prior year.
 
-A low priority task is to determine whether municipalities without a value in the `Shapefile?` column and with a value greater than 10,000 in the `Population` column have subdivisions, by finding the page for the municipal council on each website and evaluating whether members are elected per division or at-large. If the municipality has no subdivisions, put 'N/A' in columns G to N.
+A low priority task is determining whether municipalities without a value in the `Shapefile?` column and with a value greater than 10,000 in the `Population` column have subdivisions, by finding the page for the municipal council on each website and evaluating whether members are elected per division or at-large. If it has no subdivisions, put `N/A` in columns G to N.
 
 In the past, we have trained non-experts to perform the tasks below using [similar instructions](https://docs.google.com/document/d/1I4xdWK14CrjSdyb0KVRILzhTEaHQHqdXlpXX_SxVp80/edit).
 
