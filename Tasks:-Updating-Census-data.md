@@ -50,7 +50,6 @@ Run:
 
 * `ruby boundaries/ca_qc_districts/sets.rb` and [its following steps](https://github.com/opennorth/represent-canada-data/#quebec)
 * `invoke definitions`
-* `invoke definitions --base=../represent-canada-private-data`
 * `../represent-canada/manage.py analyzeshapefiles -d . > manifest`
 * `invoke spreadsheet --base=. --private-base=../represent-canada-private-data`
 
@@ -62,6 +61,8 @@ Note: The geographic codes in the following files are validated by the `definiti
 * `boundaries/ca_qc_districts/definition.py`
 
 ## `represent-canada-private-data`
+
+From `represent-canada-data`, run `invoke definitions --base=../represent-canada-private-data`
 
 Also, grep for `(?<!'division_id': )'ocd-division/country:ca|[^\n,:-]\b\d{7}\b[^&.<]|[^\n',/]ocd-division/country:ca|[^/]\bcs?d:` to find constants.
 
