@@ -25,9 +25,7 @@ The following repositories may require updates, in this order:
 
 Also, in `scripts/country-ca/`, grep for `\b\d{7}\b|ocd-division/country:ca` to find constants.
 
-[Regenerate the identifiers](https://github.com/opencivicdata/ocd-division-ids/blob/master/scripts/country-ca/README.md#maintenance) and update `country-ca.csv` in `represent-canada-data` and `scrapers-ca`:
-
-    curl -O https://raw.githubusercontent.com/opencivicdata/ocd-division-ids/master/identifiers/country-ca.csv
+[Regenerate the identifiers](https://github.com/opencivicdata/ocd-division-ids/blob/master/scripts/country-ca/README.md#maintenance).
 
 ## `represent-canada`
 
@@ -36,6 +34,10 @@ If Canada adds or removes a province or territory, update `key_map` in `finder/s
 Also, grep for `ocd-division/country:ca` to find constants.
 
 ## `represent-canada-data`
+
+Update `country-ca.csv`:
+
+    curl -O https://raw.githubusercontent.com/opencivicdata/ocd-division-ids/master/identifiers/country-ca.csv
 
 * `tasks.py`: In `spreadsheet`, update the StatCan URLs and the following for-loops
 * `constants.py`: Update `municipal_subdivisions`
@@ -68,6 +70,10 @@ Note: The geographic codes in the following files are validated by the `definiti
 * `boundaries/ca_sk_divisions/definition.py`
 
 ## `scrapers-ca`
+
+Update `country-ca.csv`:
+
+    curl -O https://raw.githubusercontent.com/opencivicdata/ocd-division-ids/master/identifiers/country-ca.csv
 
 * `tasks.py`: In `get_definition`, update the StatCan URLs and the following for-loops
 
