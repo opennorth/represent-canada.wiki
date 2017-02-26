@@ -29,7 +29,7 @@ Also, in `scripts/country-ca/`, grep for `\b\d{7}\b|ocd-division/country:ca` to 
 
 ## `represent-canada`
 
-If Canada adds or removes a province or territory, update `key_map` in `finder/static/js/data.js`.
+If a province or territory is added or removed, update `key_map` in `finder/static/js/data.js`.
 
 Also, grep for `ocd-division/country:ca` to find constants.
 
