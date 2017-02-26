@@ -1,4 +1,4 @@
-Every five years, we must update the Census data on which Represent relies.
+Every five years, we must update the Census data on which Represent relies. The last update was for Census 2016.
 
 First, manually compare the tables for Census [division](https://www12.statcan.gc.ca/census-recensement/2016/ref/dict/tab/t1_4-eng.cfm) and [subdivision](https://www12.statcan.gc.ca/census-recensement/2016/ref/dict/tab/t1_5-eng.cfm) types across Census years. Note any new types to be integrated. Then, update the software and spreadsheets as described below.
 
