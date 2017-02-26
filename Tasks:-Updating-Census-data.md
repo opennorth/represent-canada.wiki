@@ -18,10 +18,10 @@ The following repositories may require updates, in this order:
 * `utils.rb`: Update `census_division_type_names` and `census_subdivision_type_names`
 * `ca_census_divisions.rb`: Update `names`
 * `ca_census_subdivisions.rb`: Update `names`, `name`
-* `ca_municipal_subdivisions.rb`: Update `names`, `posts_count`, `type_map`, `census_subdivisions_on`
+* `ca_municipal_subdivisions.rb`: Update `names`, `posts_count`, `has_children`, `type_map`, `census_subdivisions_on`, `census_subdivisions_sk`
 * `ca_provinces_and_territories.rb`: Update `rows`
 * `ca_regions.rb`: Update `rows`
-* `classes.rb`: Update `normalize`, `@name_mappings`
+* `classes.rb`: Update `normalize`, `@name_mappings`, `@type_patterns`
 
 Also, in `scripts/country-ca/`, grep for `\b\d{7}\b|ocd-division/country:ca` to find constants.
 
