@@ -5,6 +5,7 @@
 * [[Tasks: Request boundaries]]
 * [[Tasks: Respond to emails]]
 * [[Tasks: Miscellaneous]]
+* [[Tasks: Updating Census data]]
 * [[Troubleshooting]]
 
 ## Overview
