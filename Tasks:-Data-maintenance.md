@@ -100,7 +100,6 @@ County of Grande Prairie No. 1 Council                       Expected Grande Pra
 Strathcona County Council                                    Expected Strathcona County Municipal Council
 Langley Township Council                                     Expected Langley District Council
 Haldimand County Council                                     Expected Haldimand County City Council
-Markham City Council                                         Expected Markham Town Council
 ```
 
 The task uses a jurisdiction's Census data to guess its legislature's proper name. However, Census data may not correspond with how the jurisdiction refers to its legislature.
