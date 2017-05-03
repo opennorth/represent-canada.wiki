@@ -1,6 +1,6 @@
 ## Tasks
 
-Refer to the [[Troubleshooting]] page if you encounter errors, and the [expected output](#expected-output) below if the maintenance tasks return output.
+If you encounter errors, refer to the [[Troubleshooting]] page. If the maintenance tasks return output, refer to the [expected output](#expected-output) below.
 
 ### Regularly
 
