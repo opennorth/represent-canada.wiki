@@ -40,7 +40,7 @@ The options in order of preference are to:
 
 1. [Request the jurisdiction to publish the data according to the Represent CSV Schema](https://github.com/opennorth/represent-canada/wiki/Tasks%3A-Represent-CSV-Schema)
 1. Write a scraper in `scrapers-ca` to collect the data, in which case it is appropriate to ask the user to agree to pay a reasonable one-time fee to author and maintain the scraper
-1. Ask the user to author and share a spreadsheet in Google Sheets that follows the [Represent CSV Schema](http://represent.opennorth.ca/government/), and then [import it](https://github.com/opennorth/represent-canada/wiki/Tasks%3A-Represent-CSV-Schema#3-importing-the-data-into-represent)
+1. Ask the user to author and share a spreadsheet in Google Sheets (you can email a link to [this template](https://docs.google.com/spreadsheets/d/1hBdjU-N-B3e3bQWIsotHDsdaNxpNLvXmF_Pk3KH0Fz4/edit#gid=0) for them to copy) that follows the [Represent CSV Schema](http://represent.opennorth.ca/government/), and then [import it](https://github.com/opennorth/represent-canada/wiki/Tasks%3A-Represent-CSV-Schema#3-importing-the-data-into-represent)
 
 The first option provides good quality data at no cost. The second option provides good quality data at some cost. The third option provides lower quality data at no cost. With Represent, we prefer not to sacrifice quality to lower cost.
 
