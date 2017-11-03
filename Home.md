@@ -20,13 +20,13 @@ The service is heavily automated and can be maintained by a single highly traine
 
 ### Data sources
 
-The project imports boundary data by cloning two repositories: one [public](https://github.com/opennorth/represent-canada-data) and one [private](https://github.com/opennorth/represent-canada-private-data). Read [[Tasks: Request boundaries]] for more.
+The Django project imports boundary data by cloning two repositories: one [public](https://github.com/opennorth/represent-canada-data) and one [private](https://github.com/opennorth/represent-canada-private-data). Read [[Tasks: Request boundaries]] for more.
 
-The project imports representative data by requesting a `data_url` for each [representative set](https://represent.opennorth.ca/representative-sets/?limit=0). The `data_url` points to [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app), which runs on Heroku.
+The Django project imports representative data by requesting the `data_url` of each [representative set](https://represent.opennorth.ca/representative-sets/?limit=0). The `data_url` points to [scrapers_ca_app](https://github.com/opennorth/scrapers_ca_app), which runs on Heroku.
 
 `scrapers_ca_app` wraps [scrapers-ca](https://github.com/opencivicdata/scrapers-ca/), which contains HTML and CSV scrapers. HTML scrapers are more expensive to maintain, so we regularly [[request municipalities with open data catalogs to publish CSV data|Tasks: Represent CSV Schema]].
 
-In rare cases, we work with external partners to manually fill a Google Sheet whose headers match our [CSV Schema](http://represent.opennorth.ca/government/). We do this rarely, because our automated systems can't determine when that manual data goes stale and because the source is non-authoritative. We have done this for provincial elections and for major users who want to run a large campaign against multiple municipalities; in the latter case, we create a representative set with a slug like `campaign-set-#` to indicate to other users that it is an irregular representative set. The Google Sheets are imported using CSV scrapers, in which we track the contact person and the creation date to measure timeliness. We collect the Google Sheets into a [folder](https://drive.google.com/drive/u/0/folders/0B7gRCWnI02hoazF4cWY3dVRTN28).
+In rare cases, we work with external partners to manually fill a Google Sheet whose headers match our [CSV Schema](http://represent.opennorth.ca/government/). We do this rarely, because our automated systems can't determine when that manual data goes stale and because the source is non-authoritative. We have done this for provincial elections and for major users who want to run a large campaign against multiple municipalities; in the latter case, we create a representative set with a slug like `campaign-set-#` to indicate to other users that it is an irregular representative set. The Google Sheets are typically imported using CSV scrapers in `scrapers-ca`, in which we track the contact person and the creation date to measure timeliness. We collect the Google Sheets into a [folder](https://drive.google.com/drive/u/0/folders/0B7gRCWnI02hoazF4cWY3dVRTN28).
 
 ### Other pieces
 
