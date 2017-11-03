@@ -39,7 +39,7 @@ Update `country-ca.csv`:
 
     curl -O https://raw.githubusercontent.com/opencivicdata/ocd-division-ids/master/identifiers/country-ca.csv
 
-* `tasks.py`: In `spreadsheet`, update the StatCan URLs and the following for-loops
+* `tasks.py`: In `spreadsheet`, update the StatCan URLs and the for-loops that follow
 * `constants.py`: Update `municipal_subdivisions`
 * `boundaries/ca_cd/definition.py`: Update URLs and run `invoke shapefiles --base=boundaries/ca_cd`
 * `boundaries/ca_csd/definition.py`: Update URLs and run `invoke shapefiles --base=boundaries/ca_csd`
@@ -76,7 +76,7 @@ Update `country-ca.csv`:
 
     curl -O https://raw.githubusercontent.com/opencivicdata/ocd-division-ids/master/identifiers/country-ca.csv
 
-* `tasks.py`: In `get_definition`, update the StatCan URLs and the following for-loops
+* `tasks.py`: In `get_definition`, update the StatCan URLs and the for-loops that follow
 
 Also, grep for `(?<!division_id = )'ocd-division/country:ca|[^:]\b\d{7}\b|[^\n',]ocd-division/country:ca` to find constants except in `division_id` variables of `__init__.py` files.
 
@@ -84,7 +84,7 @@ Run `invoke tidy`
 
 ## `scrapers_ca_app`
 
-* `reports/management/commands/status.py`: Update the StatCan URLs and the following for-loops
+* `reports/management/commands/status.py`: Update the StatCan URLs and the for-loops that follow
 
 Also, in `reports/`, grep for `[^:]\b\d{7}\b|ocd-division/country:ca` to find constants.
 
