@@ -1,5 +1,7 @@
 ## Regular tasks
 
+*You should read the overview and documentation below before performing these tasks. They are only at the top of the page for easy reference by regular users.*
+
 * [[Tasks: Data maintenance]]
 * [[Tasks: Represent CSV Schema]]
 * [[Tasks: Request boundaries]]
