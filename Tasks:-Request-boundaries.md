@@ -24,7 +24,7 @@ If the government refuses, send an FOI request. All governments fulfill FOI requ
 
 If you'll be sending dozens of emails, it will be easier to [perform a mail merge using Google Apps Script](https://developers.google.com/apps-script/articles/mail_merge). You may be able to reuse our [old mail merge spreadsheet](https://docs.google.com/spreadsheets/d/1-ys51WGDNmgIzcvX9f4Y0zpvLLmL_un-x3p7Fuga7hw/edit#gid=0).
 
-## 3. Importing the data into Represent
+## 2. Importing the data into Represent
 
 See [these instructions](https://docs.google.com/document/d/1I4xdWK14CrjSdyb0KVRILzhTEaHQHqdXlpXX_SxVp80/edit) and the [represent-canada-data instructions](https://github.com/opennorth/represent-canada-data/#process-shapefiles). After creating the definition file and adding the data files, re-run the [represent-canada-data maintenance tasks](https://github.com/opennorth/represent-canada-data/#regular-tasks), setting the `--base` option to the new directory you created, except for the `spreadsheet` task which you should run as documented.
 
