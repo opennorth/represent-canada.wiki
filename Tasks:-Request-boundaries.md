@@ -1,4 +1,4 @@
-If an upcoming federal, provincial or territorial election uses new boundaries, name the new boundary set with an appropriate parenthesized suffix. After the election, [rename the old boundary set](https://github.com/opennorth/represent-canada/issues/102) and update the representative set's boundary set in the [Django admin](http://represent.opennorth.ca/admin/representatives/representativeset/).
+**Note:** If an upcoming federal, provincial or territorial election uses new boundaries, name the new boundary set with an appropriate parenthesized suffix. After the election, [rename the old boundary set](https://github.com/opennorth/represent-canada/issues/102) and update the representative set's boundary set in the [Django admin](http://represent.opennorth.ca/admin/representatives/representativeset/).
 
 If you need to know the EPSG code for a PRJ file, use the [Prj2EPSG](http://prj2epsg.org/search) service.
 
