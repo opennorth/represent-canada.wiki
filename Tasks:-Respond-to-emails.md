@@ -22,6 +22,8 @@ This is the most frequent email, but there is no resolution for the error. You c
 
 > Since Open North (and our users) cannot afford that data, we instead rely on latitude-longitude data for postal codes. Relying on lat-long will be inaccurate for the postal codes that cross electoral boundaries - and we can’t be sure that the lat-long itself is accurate. At the provincial level, only Quebec offers concordances.
 
+## A user reports a discrepancy between the demo and API
+
 > The page http://represent.opennorth.ca/demo/ doesn't use the Represent API's postcodes endpoint. It instead submits any user-provided text to Google, which transforms it to a latitude and longitude. Note that Google has postcode errors.
 
 ## A user will exceed the rate limit
