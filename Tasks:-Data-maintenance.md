@@ -61,7 +61,7 @@ Newfoundland and Labrador and Quebec have non-standard licensing arrangements.
 Bonnyville No. 87 wards                                      Expected slug to be Bonnyville No. 87 divisions not Bonnyville No. 87 wards
 ```
 
-Bonnyville No. 87 has non-standard boundary names.
+Bonnyville No. 87 (represent-canada-private-data) has non-standard boundary names.
 
 #### `invoke urls`
 
