@@ -44,14 +44,9 @@ Montréal boroughs and districts                              Expected authority
 The boundary set is exceptional, since the Conseil municipal has representatives of the borough and district levels.
 
 ```
-Hamilton wards                                               Non-unique values
-```
-
-Hamilton's `licence_url` is the same as its `source_url`.
-
-```
 Newfoundland and Labrador electoral districts (2006)         Expected LICENSE.txt to match "all rights reserved" template
 Newfoundland and Labrador electoral districts                Expected LICENSE.txt to match "all rights reserved" template
+Quebec electoral districts (2017)                            Expected authority to be Her Majesty the Queen in Right of Quebec not Directeur général des élections du Québec
 Quebec electoral districts                                   Expected authority to be Her Majesty the Queen in Right of Quebec not Directeur général des élections du Québec
 ```
 
