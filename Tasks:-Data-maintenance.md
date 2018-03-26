@@ -134,6 +134,8 @@ Expected 2 sources after 3 requests ca_sk/people.py
 
 #### `manage.py mappings`
 
+*This command no longer exists, but we retain this documentation in case we restore it.*
+
 ```
 >1 subtypes for ocd-division/country:ca/csd:2466023: ['borough', 'district']
 ```
