@@ -59,7 +59,5 @@ Read the deployment instructions of:
 
 Other deployments are:
 
-* [image-proxy](https://github.com/jpmckinney/image-proxy/#deployment) on Heroku (`represent-image-proxy`)
-  * Caches photos, used by the `scrapers-ca` `ca_sk` scraper via AWS Cloudfront
 * [scrapers-ca-ruby](https://github.com/opennorth/scrapers-ca-ruby#deployment) on Heroku (`scrapers-ruby`)
   * Publishes MP's Twitter accounts, used by the `scrapers-ca` `ca` scraper
