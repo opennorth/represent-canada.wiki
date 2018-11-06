@@ -63,6 +63,7 @@ Bonnyville No. 87 (represent-canada-private-data) has non-standard boundary name
 ```
 301 https://www.geosask.ca/Portal/jsp/terms_popup.jsp
 307 http://chathamkentopendata-chatham-kent.opendata.arcgis.com/datasets/1f4428dd5d764320b4246d190cfb70cb_0
+403 https://www.arcgis.com/sharing/rest/content/items/2ffb1ce148804fe4ade2414e6ef10d21/data
 ```
 
 GeoSask and Chatham Kent's open data catalogs no longer exist. Saskatchewan electoral districts are now available from Elections Saskatchewan but without a license, so we continue to attribute GeoSask.
