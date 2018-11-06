@@ -124,13 +124,11 @@ If the jurisdiction's `url` contains a path, the task reminds you to double-chec
 Expected 2 sources after 4 requests ca/people.py
 Expected 2 sources after 3 requests ca_ab/people.py
 Expected 2 sources after 3 requests ca_mb_winnipeg/people.py
-Expected 2 sources after 3 requests ca_sk/people.py
 ```
 
 * `ca`: We don't add a source URL for the Twitter usernames. A request validates the photo.
 * `ca_ab`: A request retrieves the temporary CSV file.
 * `ca_mb_winnipeg`: We make a different request for the mayor.
-* `ca_sk`: A request caches the photo.
 
 ### `scrapers_ca_app`
 
