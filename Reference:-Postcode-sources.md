@@ -9,11 +9,11 @@ There is a [GIS StackExchange thread](http://gis.stackexchange.com/questions/41/
 
 Many of the following databases are reported to have duplicate entries.
 * [Geocoder.ca](http://geocoder.ca/?freedata=1) (free)
-* [ZipCodeDownload.com Canada 6-digit Postal Code Data Premium Edition](http://zipcodedownload.com/Products/Compare/CAN6) ($99.95)
-* [IGEOCODE Canada Postal Codes Premium Edition](http://www.igeocode.com/products/capostalcodes/demo) ($125.95)
+* [ZipCodeDownload.com Canada 6-digit Postal Code Data Premium Edition](http://zipcodedownload.com/Products/Compare/CAN6) ($USD99.95)
+* [IGEOCODE Canada Postal Codes Premium Edition](http://www.igeocode.com/products/capostalcodes/demo) ($USD125.95)
 * [GeoData Ltd](http://www.geopostcodes.com/Canada) ($USD149)
 * [Zip-Codes.com Canadian Postal Code Database Standard Version](http://www.zip-codes.com/canadian-postal-code-database.asp) ($USD169.95)
-* [GreatData.com Canada Latitude and Longitude Database](http://greatdata.com/canada-postalcodes-lat-long) ($599) 
+* [GreatData.com Canada Latitude and Longitude Database](http://greatdata.com/canada-postalcodes-lat-long) ($USD599) 
 * [Pitney Bowes FSA/6 Digit Postal Code Bundle](https://www.pitneybowes.com/us/data/boundary-data/canada-postal-codes.html) (~$6600 starting at 1-5 Customers)
 * [Geografx Canadian 6-Digit Postal Codes](http://www.geografx.com/postal-codes-fsaldu-fsa-post-zip-code-point-data.html#fsaldu_postal_codes_canada) (~$11,275 per user)
 * DMTI Spatial CanMap Postal Code Suite (~$10,000)
